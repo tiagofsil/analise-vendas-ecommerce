@@ -1,0 +1,1231 @@
+id_venda,data_venda,categoria_produto,regiao_cliente,forma_pagamento,quantidade,preco_unitario,avaliacao_cliente
+1,2023-12-08 20:07:00.350291,Casa e Cozinha,Sul,Cartão de Débito,1,33.6,5.0
+2,2023-09-19 02:01:18.065054,Moda,Centro-Oeste,Cartão de Crédito,3,740.35,3.0
+3,2023-12-10 01:15:39.783152,Casa e Cozinha,Sudeste,Pix,3,745.0,4.0
+4,2023-11-29 10:14:54.745621,Moda,Sudeste,Cartão de Débito,5,712.15,4.0
+5,2023-11-13 22:39:31.976647,Eletrônicos,Sudeste,Boleto,1,265.78,5.0
+6,2023-02-06 17:36:52.844036,Beleza,Sul,Cartão de Crédito,5,755.95,5.0
+7,2023-05-22 11:18:33.928273,Casa e Cozinha,Sul,Boleto,4,495.55,5.0
+8,2023-04-11 04:24:13.211009,Esporte,Nordeste,Boleto,5,345.82,
+9,2023-01-27 09:53:17.664720,Esporte,Sudeste,Pix,2,568.42,2.0
+10,2023-12-07 22:15:30.775646,Livros,Centro-Oeste,Boleto,5,25.92,4.0
+11,2023-09-22 10:10:06.505421,Moda,Centro-Oeste,Pix,3,141.52,4.0
+12,2023-02-09 11:11:21.567973,Casa e Cozinha,Sudeste,Cartão de Débito,4,671.93,4.0
+13,2023-08-22 10:59:20.967472,Livros,Sudeste,Cartão de Crédito,2,231.08,1.0
+14,2023-04-15 03:07:21.367806,Casa e Cozinha,Sudeste,Boleto,5,544.24,3.0
+15,2023-09-02 09:17:15.863219,Moda,Sul,Cartão de Crédito,4,355.82,5.0
+16,2023-04-27 21:08:15.412844,Esporte,Sul,Boleto,4,771.5,5.0
+17,2023-10-17 22:11:54.595496,Eletrônicos,Sul,Cartão de Crédito,2,857.89,4.0
+18,2023-03-25 18:57:20.867389,Esporte,Norte,Boleto,5,796.95,4.0
+19,2023-12-26 10:42:32.126772,Livros,Centro-Oeste,Boleto,4,254.5,4.0
+20,2023-05-20 08:18:24.920767,Beleza,Centro-Oeste,Boleto,4,186.83,5.0
+21,2023-01-07 09:00:27.022518,Eletrônicos,Nordeste,Boleto,1,434.87,5.0
+22,2023-03-18 12:05:24.270225,Livros,Sul,Boleto,4,21.49,5.0
+23,2023-08-15 18:41:44.086738,Moda,Norte,,1,37.84,4.0
+24,2023-09-17 20:52:38.632193,Eletrônicos,,Boleto,5,504.66,3.0
+25,2023-05-24 21:35:52.793994,Livros,Centro-Oeste,Boleto,5,475.6,2.0
+26,2023-11-25 11:31:46.588824,Moda,Sul,Boleto,5,895.21,5.0
+27,2023-06-04 19:53:47.689741,Esporte,Nordeste,Cartão de Crédito,3,193.63,5.0
+28,2023-08-01 04:57:50.892410,Beleza,Sul,Pix,5,243.42,5.0
+29,2023-10-23 23:55:11.759799,Moda,Sudeste,Boleto,4,115.48,4.0
+30,2023-02-27 09:04:03.202668,Casa e Cozinha,Sul,Pix,2,827.03,5.0
+31,2023-10-18 12:46:14.311926,Moda,Sudeste,Boleto,1,703.36,
+32,2023-07-28 06:14:42.735613,Moda,Sudeste,Boleto,3,742.77,4.0
+33,2023-10-18 12:46:14.311926,Beleza,Nordeste,Cartão de Crédito,5,813.95,4.0
+34,2023-06-20 14:46:20.316930,Casa e Cozinha,,Cartão de Débito,5,479.54,
+35,2023-09-10 06:43:32.176814,Livros,Sul,Cartão de Débito,2,414.31,4.0
+36,2023-12-17 08:07:36.380316,Livros,,Cartão de Crédito,2,307.4,
+37,2023-07-16 02:48:08.407005,Moda,Sul,Pix,3,536.45,
+38,2023-01-07 01:43:17.164303,Casa e Cozinha,Centro-Oeste,Cartão de Débito,1,417.04,5.0
+39,2023-09-13 00:18:00.900750,Casa e Cozinha,Centro-Oeste,Cartão de Crédito,5,414.64,5.0
+40,2023-02-20 09:29:16.463719,Beleza,Norte,Cartão de Crédito,3,844.18,5.0
+41,2023-04-28 11:42:35.129274,Esporte,Centro-Oeste,Cartão de Débito,4,885.87,5.0
+42,2023-07-02 03:38:34.929107,Livros,Nordeste,Pix,4,719.89,4.0
+43,2023-04-06 15:06:45.337781,Beleza,Sudeste,,3,684.73,2.0
+44,2023-01-04 22:43:08.156797,Eletrônicos,Norte,Boleto,5,617.29,4.0
+45,2023-03-15 03:56:35.829858,Livros,Nordeste,Pix,3,161.98,5.0
+46,2023-08-24 13:59:29.974979,Beleza,Sul,Pix,5,67.31,3.0
+47,2023-06-21 05:20:40.033361,Livros,Sudeste,Cartão de Débito,2,626.29,1.0
+48,2023-09-30 07:36:22.819015,Esporte,Centro-Oeste,Cartão de Débito,3,659.98,3.0
+49,2023-01-28 15:01:57.097581,Eletrônicos,Sudeste,Boleto,5,56.57,5.0
+50,2023-10-17 22:11:54.595496,Esporte,Sul,Cartão de Crédito,3,836.33,
+51,2023-06-04 05:19:27.973311,Eletrônicos,Norte,Cartão de Débito,3,95.66,
+52,2023-08-24 06:42:20.116763,Moda,Norte,Cartão de Débito,5,268.02,4.0
+53,2023-01-11 07:43:35.179316,Beleza,Norte,Pix,5,610.06,5.0
+54,2023-03-04 05:38:40.934111,Eletrônicos,Centro-Oeste,Cartão de Débito,1,165.34,5.0
+55,2023-12-02 03:49:23.469557,Esporte,Nordeste,Cartão de Débito,3,64.04,4.0
+56,2023-11-08 04:13:24.670558,Livros,Nordeste,Cartão de Débito,4,308.06,5.0
+57,2023-11-06 23:04:45.237698,Eletrônicos,Sudeste,Cartão de Débito,3,692.88,3.0
+58,2023-06-21 12:37:49.891576,Beleza,Centro-Oeste,Pix,3,381.11,
+59,2023-12-09 17:58:29.924937,Eletrônicos,Norte,Boleto,5,592.88,4.0
+60,2023-08-02 02:49:20.467055,Casa e Cozinha,Norte,Boleto,3,527.96,4.0
+61,2023-05-02 17:42:53.144286,Livros,Sul,Cartão de Crédito,3,34.66,5.0
+62,2023-08-10 07:32:46.638865,Beleza,Sul,Cartão de Débito,4,889.86,4.0
+63,2023-02-18 21:03:27.172643,Beleza,Norte,Pix,5,51.66,4.0
+64,2023-03-03 00:30:01.501251,Moda,Norte,Cartão de Crédito,3,871.51,5.0
+65,2023-10-30 01:38:28.924103,Esporte,Centro-Oeste,Cartão de Crédito,2,501.63,1.0
+66,2023-03-23 15:57:11.859883,Moda,Nordeste,Boleto,1,867.4,5.0
+67,2023-09-05 10:08:54.445371,Beleza,Sul,Pix,4,116.56,4.0
+68,2023-05-19 03:09:45.487906,Livros,Nordeste,Pix,3,449.01,5.0
+69,2023-11-05 10:38:55.946622,Eletrônicos,Centro-Oeste,Pix,2,165.01,5.0
+70,2023-03-31 13:23:28.173477,Eletrônicos,Norte,Boleto,3,60.11,4.0
+71,2023-08-07 06:41:08.056713,Livros,Nordeste,Boleto,3,561.51,5.0
+72,2023-04-13 07:24:22.218515,Beleza,Norte,Boleto,5,198.89,5.0
+73,2023-09-24 13:10:15.512927,Eletrônicos,Norte,Boleto,5,535.11,5.0
+74,2023-11-23 15:48:47.439532,Eletrônicos,Sudeste,Boleto,5,114.44,5.0
+75,2023-08-29 03:16:57.848206,Eletrônicos,,Cartão de Débito,2,308.81,5.0
+76,2023-03-07 13:47:29.374478,Esporte,Nordeste,Cartão de Débito,3,706.74,3.0
+77,2023-08-20 15:16:21.818181,Esporte,Norte,Pix,1,401.79,4.0
+78,2023-02-26 18:29:43.486238,Casa e Cozinha,Centro-Oeste,Cartão de Crédito,4,570.55,
+79,2023-04-26 01:25:16.263552,Moda,Sudeste,Pix,5,588.0,4.0
+80,2023-05-30 08:44:50.241868,Livros,Norte,Cartão de Crédito,5,761.72,3.0
+81,2023-11-20 00:22:49.140950,Livros,Sul,Boleto,3,302.56,4.0
+82,2023-12-25 05:33:52.693911,Livros,Sul,Cartão de Crédito,3,623.26,3.0
+83,2023-01-05 06:00:18.015012,Casa e Cozinha,Sudeste,Pix,2,866.03,4.0
+84,2023-01-20 10:18:30.925771,Esporte,Centro-Oeste,Pix,2,661.27,
+85,2023-06-07 20:45:26.271893,Beleza,Norte,Cartão de Crédito,5,448.54,4.0
+86,2023-12-16 17:33:16.663886,Beleza,Nordeste,Cartão de Débito,3,573.18,4.0
+87,2023-07-16 10:05:18.265221,Casa e Cozinha,Sudeste,Boleto,1,669.62,
+88,2023-11-26 16:40:26.021684,Beleza,Centro-Oeste,Boleto,4,556.86,
+89,2023-12-19 18:24:55.246038,Livros,Nordeste,Pix,3,29.76,4.0
+90,2023-06-29 17:21:16.063386,Moda,Sul,Cartão de Débito,3,187.37,4.0
+91,2023-04-29 16:51:14.562135,Eletrônicos,Sul,Cartão de Crédito,2,732.26,5.0
+92,2023-05-07 21:34:40.733944,Esporte,Nordeste,Boleto,4,256.3,5.0
+93,2023-03-29 10:23:19.165971,Esporte,Sudeste,Cartão de Débito,5,662.43,5.0
+94,2023-04-25 18:08:06.405337,Casa e Cozinha,Sul,Boleto,3,344.33,5.0
+95,2023-03-11 19:47:47.389491,Esporte,Norte,Cartão de Débito,5,476.87,5.0
+96,2023-11-05 17:56:05.804837,Livros,Nordeste,Cartão de Débito,3,75.16,4.0
+97,2023-01-13 03:26:34.328607,Beleza,Nordeste,Pix,5,175.38,5.0
+98,2023-11-16 01:39:40.984153,Livros,Sul,Boleto,4,862.12,4.0
+99,2023-02-10 16:20:01.000834,Casa e Cozinha,Sudeste,Cartão de Crédito,2,802.77,5.0
+100,2023-03-02 17:12:51.643035,Livros,Norte,Pix,4,592.26,5.0
+101,2023-08-25 11:50:59.549624,Beleza,Sudeste,Pix,1,421.79,2.0
+102,2023-10-10 00:45:38.281901,Moda,Centro-Oeste,Cartão de Crédito,2,613.05,4.0
+103,2023-11-17 14:05:30.275229,Casa e Cozinha,Centro-Oeste,Pix,4,562.47,4.0
+104,2023-11-22 03:22:58.148457,Moda,Sul,Cartão de Débito,1,518.17,4.0
+105,2023-06-02 09:36:28.824020,Eletrônicos,Sul,Cartão de Débito,3,67.37,5.0
+106,2023-05-04 06:08:42.435362,Moda,Sul,Boleto,3,575.03,4.0
+107,2023-09-02 02:00:06.005004,Eletrônicos,Centro-Oeste,Boleto,5,695.49,5.0
+108,2023-01-30 18:02:06.105087,Eletrônicos,Sudeste,Cartão de Crédito,2,894.76,2.0
+109,2023-07-27 08:23:13.160967,Moda,Sudeste,Boleto,3,24.8,5.0
+110,2023-08-09 02:24:07.206005,Casa e Cozinha,Sul,Cartão de Débito,2,661.2,5.0
+111,2023-10-19 10:37:43.886572,Beleza,Norte,Cartão de Crédito,3,521.03,5.0
+112,2023-07-05 19:04:33.227689,Livros,Sudeste,Cartão de Crédito,5,399.14,4.0
+113,2023-07-14 21:39:28.974145,Livros,Centro-Oeste,Boleto,4,127.9,
+114,2023-11-09 02:04:54.245204,Beleza,Nordeste,Cartão de Débito,5,377.04,4.0
+115,2023-06-02 09:36:28.824020,Eletrônicos,Nordeste,Cartão de Crédito,1,328.62,1.0
+116,2023-08-21 13:07:51.392827,Eletrônicos,Nordeste,Cartão de Débito,3,283.0,4.0
+117,2023-05-01 12:34:13.711426,Casa e Cozinha,Norte,Cartão de Débito,1,661.83,2.0
+118,2023-09-22 02:52:56.647206,Esporte,Sul,Cartão de Débito,1,635.14,
+119,2023-08-30 01:08:27.422852,Moda,Centro-Oeste,Boleto,2,536.28,4.0
+120,2023-04-30 00:08:24.420350,Eletrônicos,Norte,Pix,3,845.72,5.0
+121,2023-03-04 12:55:50.792326,Livros,Centro-Oeste,Pix,1,324.62,5.0
+122,2023-11-12 02:56:32.827356,Casa e Cozinha,Centro-Oeste,Cartão de Crédito,4,230.76,4.0
+123,2023-09-28 11:53:23.669724,Moda,Sul,Cartão de Débito,1,595.47,5.0
+124,2023-09-19 23:52:47.639699,Casa e Cozinha,Nordeste,Boleto,4,190.95,2.0
+125,2023-08-14 06:15:54.795663,Moda,Sul,Cartão de Débito,2,293.78,4.0
+126,2023-06-20 22:03:30.175145,Moda,Norte,Cartão de Débito,1,213.77,1.0
+127,2023-11-06 15:47:35.379482,Beleza,Norte,Boleto,5,76.2,
+128,2023-01-29 20:10:36.530442,Eletrônicos,Norte,Pix,2,747.34,
+129,2023-05-27 22:27:31.376146,Casa e Cozinha,Sul,Cartão de Débito,4,240.27,4.0
+130,2023-03-11 19:47:47.389491,Casa e Cozinha,Centro-Oeste,Cartão de Débito,2,433.63,4.0
+131,2023-08-16 01:58:53.944954,Beleza,Centro-Oeste,Pix,1,53.33,5.0
+132,2023-12-29 11:34:10.708924,Livros,Sudeste,Boleto,3,633.92,4.0
+133,2023-06-13 22:28:43.436196,Livros,Norte,Cartão de Crédito,3,307.55,5.0
+134,2023-11-18 11:56:59.849874,Eletrônicos,Centro-Oeste,Pix,4,674.09,5.0
+135,2023-06-09 01:54:05.704753,Eletrônicos,Sudeste,Cartão de Crédito,4,379.98,4.0
+136,2023-12-26 03:25:22.268557,Esporte,Centro-Oeste,Cartão de Crédito,3,188.24,5.0
+137,2023-12-03 16:15:12.760633,Beleza,Norte,Pix,4,469.16,4.0
+138,2023-06-25 04:03:48.190158,Livros,Nordeste,Cartão de Débito,2,130.5,
+139,2023-07-26 17:48:53.444537,Moda,Norte,Cartão de Crédito,5,404.88,
+140,2023-06-18 19:03:21.167639,Casa e Cozinha,Sul,Cartão de Crédito,5,295.82,3.0
+141,2023-11-04 05:30:16.513761,Eletrônicos,Centro-Oeste,Boleto,2,822.08,1.0
+142,2023-07-15 19:30:58.548790,Casa e Cozinha,Centro-Oeste,Cartão de Débito,5,68.92,
+143,2023-08-30 08:25:37.281067,Casa e Cozinha,Sul,Cartão de Crédito,1,629.21,
+144,2023-11-16 01:39:40.984153,Esporte,Sul,Boleto,2,176.73,2.0
+145,2023-02-27 09:04:03.202668,Livros,Nordeste,Cartão de Débito,4,297.35,5.0
+146,2023-07-11 20:47:50.391993,Eletrônicos,Centro-Oeste,Pix,2,382.73,4.0
+147,2023-07-10 08:22:01.100917,Casa e Cozinha,Centro-Oeste,Pix,3,818.59,4.0
+148,2023-10-23 02:03:42.185154,Eletrônicos,Nordeste,Boleto,4,229.68,5.0
+149,2023-08-04 05:49:29.474562,Moda,Sudeste,Pix,3,95.81,3.0
+150,2023-07-16 17:22:28.123436,Esporte,Nordeste,Cartão de Crédito,4,297.04,
+151,2023-04-07 05:41:05.054211,Moda,Norte,Cartão de Débito,5,107.64,4.0
+152,2023-07-27 08:23:13.160967,Eletrônicos,Centro-Oeste,Cartão de Crédito,2,128.81,5.0
+153,2023-07-21 06:39:55.996663,Eletrônicos,Sul,Cartão de Crédito,1,522.86,4.0
+154,2023-12-11 20:58:38.932443,Livros,Norte,Pix,4,68.9,4.0
+155,2023-05-14 21:09:27.472894,Casa e Cozinha,Centro-Oeste,Cartão de Crédito,4,42.37,5.0
+156,2023-06-20 22:03:30.175145,Casa e Cozinha,Nordeste,Pix,3,647.26,3.0
+157,2023-12-11 20:58:38.932443,Moda,Norte,Cartão de Débito,5,335.06,4.0
+158,2023-10-16 17:03:15.162635,Esporte,Centro-Oeste,Cartão de Débito,3,125.96,4.0
+159,2023-12-02 03:49:23.469557,Beleza,Sudeste,Cartão de Crédito,3,239.45,2.0
+160,2023-07-31 21:40:41.034195,Casa e Cozinha,Sudeste,Boleto,5,583.25,5.0
+161,2023-02-04 00:02:24.120100,Livros,Sul,Pix,1,258.85,4.0
+162,2023-01-01 07:17:09.858215,Moda,Centro-Oeste,Pix,3,452.65,5.0
+163,2023-07-14 14:22:19.115929,Moda,Sudeste,Cartão de Crédito,3,122.7,4.0
+164,2023-03-08 11:38:58.949124,Beleza,Nordeste,Pix,4,535.46,4.0
+165,2023-09-17 06:18:18.915763,Livros,Centro-Oeste,Pix,5,294.73,3.0
+166,2023-04-27 13:51:05.554628,Esporte,Nordeste,Boleto,2,569.87,4.0
+167,2023-12-17 00:50:26.522101,Livros,Nordeste,Boleto,1,730.43,4.0
+168,2023-11-23 15:48:47.439532,Esporte,Sudeste,Cartão de Crédito,1,556.31,5.0
+169,2023-08-10 07:32:46.638865,Livros,Centro-Oeste,Boleto,5,276.74,5.0
+170,2023-03-16 16:22:25.120934,Livros,Norte,Cartão de Crédito,4,241.33,4.0
+171,2023-09-11 11:52:11.609674,Eletrônicos,Sudeste,Cartão de Débito,4,304.77,3.0
+172,2023-03-03 07:47:11.359466,Moda,Sudeste,Cartão de Crédito,5,160.69,4.0
+173,2023-02-07 00:54:02.702251,Livros,Centro-Oeste,Cartão de Débito,4,175.34,3.0
+174,2023-05-02 10:25:43.286071,Beleza,Centro-Oeste,Cartão de Crédito,1,714.76,3.0
+175,2023-08-21 13:07:51.392827,Livros,Nordeste,Pix,1,355.49,4.0
+176,2023-03-30 22:49:08.457047,Casa e Cozinha,Centro-Oeste,Boleto,2,400.86,4.0
+177,2023-03-26 16:48:50.442035,Moda,Nordeste,Cartão de Débito,5,540.73,4.0
+178,2023-09-26 01:36:04.804003,Casa e Cozinha,Sudeste,Cartão de Crédito,3,536.84,2.0
+179,2023-03-01 19:21:22.068390,Moda,Sul,Boleto,3,74.63,1.0
+180,2023-10-25 19:38:10.909090,Casa e Cozinha,Norte,Cartão de Crédito,2,750.91,3.0
+181,2023-08-16 23:50:23.519599,Livros,Sudeste,Boleto,2,171.93,3.0
+182,2023-02-13 09:54:29.724770,Livros,Centro-Oeste,Boleto,4,654.92,4.0
+183,2023-07-04 13:55:53.794829,Eletrônicos,Norte,Cartão de Crédito,2,698.81,4.0
+184,2023-12-15 05:07:27.372810,Beleza,Sul,Cartão de Débito,2,647.69,3.0
+185,2023-02-26 11:12:33.628023,Casa e Cozinha,Sul,Cartão de Débito,3,527.4,4.0
+186,2023-05-21 13:27:04.353628,Esporte,Nordeste,,4,27.93,4.0
+187,2023-07-20 01:31:16.563803,Eletrônicos,Norte,Boleto,2,333.93,3.0
+188,2023-08-20 15:16:21.818181,Casa e Cozinha,Nordeste,Pix,2,550.28,1.0
+189,2023-10-17 14:54:44.737281,Casa e Cozinha,Sudeste,Pix,4,357.89,4.0
+190,2023-05-03 01:00:03.002502,Eletrônicos,Norte,Cartão de Crédito,5,779.18,5.0
+191,2023-02-14 07:45:59.299416,Livros,Sudeste,Cartão de Crédito,4,288.29,4.0
+192,2023-12-22 11:59:23.969974,Casa e Cozinha,Nordeste,Cartão de Crédito,3,274.78,3.0
+193,2023-09-19 23:52:47.639699,Livros,Norte,Boleto,5,250.41,5.0
+194,2023-05-29 03:36:10.809007,Eletrônicos,Nordeste,Cartão de Crédito,1,309.51,4.0
+195,2023-10-09 17:28:28.423686,Livros,Norte,Cartão de Crédito,4,508.3,4.0
+196,2023-06-16 23:20:22.018348,Moda,Nordeste,Boleto,3,640.71,5.0
+197,2023-04-13 07:24:22.218515,Esporte,Sul,Boleto,5,601.37,5.0
+198,2023-09-22 10:10:06.505421,Casa e Cozinha,Nordeste,Cartão de Débito,4,729.83,4.0
+199,2023-07-14 07:05:09.257714,Beleza,Sul,Cartão de Crédito,2,799.03,4.0
+200,2023-05-24 07:01:33.077564,Esporte,Nordeste,Cartão de Crédito,4,737.23,4.0
+201,2023-02-15 12:54:38.732276,Livros,Norte,Cartão de Crédito,1,31.77,2.0
+202,2023-03-21 12:57:02.852376,Casa e Cozinha,Norte,Cartão de Débito,4,666.29,5.0
+203,2023-02-13 09:54:29.724770,Livros,Norte,Cartão de Crédito,5,199.43,3.0
+204,2023-04-15 17:41:41.084236,Moda,Centro-Oeste,Cartão de Débito,5,132.64,4.0
+205,2023-07-09 03:13:21.668056,Eletrônicos,Sudeste,Pix,4,580.06,
+206,2023-11-05 10:38:55.946622,Casa e Cozinha,Norte,Cartão de Débito,5,297.97,
+207,2023-09-25 03:44:35.229357,Moda,Sul,Pix,2,65.55,4.0
+208,2023-01-01 07:17:09.858215,Moda,Norte,Cartão de Crédito,4,136.8,5.0
+209,2023-09-30 00:19:12.960800,Casa e Cozinha,Centro-Oeste,Pix,2,15.82,4.0
+210,2023-03-18 19:22:34.128440,Livros,Sul,Cartão de Débito,2,814.35,5.0
+211,2023-05-18 05:18:15.913261,Beleza,Centro-Oeste,Boleto,3,36.79,4.0
+212,2023-11-18 19:14:09.708090,Moda,Sul,Pix,4,200.37,1.0
+213,2023-12-26 03:25:22.268557,Esporte,Nordeste,Pix,5,383.39,3.0
+214,2023-11-04 20:04:36.230191,Moda,Sudeste,Cartão de Crédito,2,330.57,4.0
+215,2023-01-03 10:17:18.865721,Beleza,Sudeste,Cartão de Débito,3,821.88,4.0
+216,2023-12-07 14:58:20.917431,Livros,Centro-Oeste,Pix,4,50.66,5.0
+217,2023-09-05 10:08:54.445371,Livros,Sudeste,Pix,4,468.31,5.0
+218,2023-03-04 20:13:00.650542,Esporte,Centro-Oeste,Pix,1,617.22,4.0
+219,2023-12-17 08:07:36.380316,Moda,Centro-Oeste,Pix,1,839.55,4.0
+220,2023-05-03 08:17:12.860717,Livros,Centro-Oeste,Boleto,2,564.03,3.0
+221,2023-02-15 20:11:48.590492,Beleza,Sudeste,Cartão de Débito,1,726.32,5.0
+222,2023-01-17 02:09:42.485404,Casa e Cozinha,Centro-Oeste,Cartão de Crédito,2,89.1,
+223,2023-12-13 23:58:47.939949,Eletrônicos,Sudeste,Cartão de Crédito,5,356.56,
+224,2023-07-10 08:22:01.100917,Eletrônicos,Centro-Oeste,Boleto,2,345.94,5.0
+225,2023-06-27 21:38:16.914095,Eletrônicos,Norte,Cartão de Débito,1,799.37,3.0
+226,2023-02-01 06:27:55.396163,Moda,Centro-Oeste,Pix,5,148.96,2.0
+227,2023-03-18 19:22:34.128440,Esporte,Sul,Boleto,1,149.42,5.0
+228,2023-12-11 13:41:29.074228,Livros,Centro-Oeste,Cartão de Débito,2,305.77,
+229,2023-06-04 12:36:37.831526,Casa e Cozinha,Nordeste,Pix,3,63.2,3.0
+230,2023-01-30 18:02:06.105087,Beleza,Centro-Oeste,Boleto,4,176.48,1.0
+231,2023-02-16 03:28:58.448707,Casa e Cozinha,Sul,Cartão de Débito,1,869.21,5.0
+232,2023-10-05 04:11:00.550458,Beleza,Sul,Cartão de Crédito,2,393.94,2.0
+233,2023-09-24 05:53:05.654712,Moda,Sudeste,Cartão de Crédito,5,574.34,4.0
+234,2023-04-13 07:24:22.218515,Eletrônicos,Norte,Cartão de Débito,1,657.61,5.0
+235,2023-09-07 05:51:53.594662,Moda,Centro-Oeste,Cartão de Crédito,1,339.76,4.0
+236,2023-12-27 01:16:51.843202,Esporte,Sudeste,Cartão de Débito,4,145.3,3.0
+237,2023-10-18 05:29:04.453711,Esporte,Norte,Pix,2,197.82,5.0
+238,2023-02-18 13:46:17.314428,Beleza,Centro-Oeste,Cartão de Débito,3,292.24,5.0
+239,2023-08-31 20:51:26.572143,Livros,Nordeste,Pix,5,577.92,
+240,2023-05-01 12:34:13.711426,Livros,Centro-Oeste,Boleto,2,367.48,4.0
+241,2023-09-05 10:08:54.445371,Beleza,Sul,Cartão de Débito,5,21.03,2.0
+242,2023-12-18 13:16:15.813177,Esporte,Sul,Boleto,1,478.22,5.0
+243,2023-05-02 10:25:43.286071,Esporte,Nordeste,Cartão de Crédito,4,830.54,4.0
+244,2023-07-13 23:47:59.399499,Esporte,Sudeste,Pix,4,733.69,4.0
+245,2023-11-17 14:05:30.275229,Moda,Norte,Cartão de Débito,3,745.31,5.0
+246,2023-07-28 13:31:52.593828,Esporte,Centro-Oeste,Boleto,4,718.63,4.0
+247,2023-05-20 08:18:24.920767,Casa e Cozinha,Sul,Pix,1,301.5,4.0
+248,2023-10-17 14:54:44.737281,Eletrônicos,,Pix,3,692.2,3.0
+249,2023-05-23 09:10:03.502919,Esporte,Nordeste,Cartão de Crédito,2,141.7,4.0
+250,2023-11-14 05:56:41.834862,Beleza,Sul,Cartão de Crédito,4,597.08,4.0
+251,2023-08-16 09:16:03.803169,Eletrônicos,Nordeste,Pix,3,582.79,4.0
+252,2023-01-12 05:35:04.753961,Moda,Centro-Oeste,Pix,1,37.63,5.0
+253,2023-03-11 12:30:37.531276,Beleza,Norte,Cartão de Débito,5,712.35,
+254,2023-06-20 14:46:20.316930,Eletrônicos,Sul,Pix,5,814.37,3.0
+255,2023-05-13 16:00:48.040033,Beleza,Sul,Cartão de Débito,1,251.66,2.0
+256,2023-01-08 21:26:16.313594,Moda,Centro-Oeste,Pix,1,733.97,1.0
+257,2023-03-10 07:21:58.098415,Casa e Cozinha,Sudeste,Cartão de Crédito,5,87.93,3.0
+258,2023-08-30 22:59:56.997497,Moda,Norte,Cartão de Débito,3,545.97,5.0
+259,2023-03-27 21:57:29.874895,Moda,Sul,Boleto,5,444.8,5.0
+260,2023-09-24 13:10:15.512927,Beleza,Norte,Cartão de Crédito,1,498.14,5.0
+261,2023-10-19 03:20:34.028356,Livros,Sul,Cartão de Débito,4,834.69,4.0
+262,2023-05-18 05:18:15.913261,Esporte,Norte,Cartão de Débito,2,786.11,4.0
+263,2023-11-06 08:30:25.521267,Esporte,Nordeste,Boleto,4,709.8,4.0
+264,2023-09-05 10:08:54.445371,Casa e Cozinha,Sul,Cartão de Débito,4,257.22,2.0
+265,2023-07-19 18:14:06.705587,Casa e Cozinha,Norte,Pix,1,821.96,5.0
+266,2023-06-15 18:11:42.585487,Esporte,Sudeste,Boleto,5,101.29,
+267,2023-11-22 10:40:08.006672,Livros,Nordeste,Cartão de Crédito,3,770.2,4.0
+268,2023-01-05 20:34:37.731442,Esporte,Nordeste,Cartão de Crédito,4,305.42,5.0
+269,2023-12-29 18:51:20.567139,Livros,Sudeste,Pix,5,62.59,4.0
+270,2023-02-17 15:54:47.739783,Casa e Cozinha,Norte,Cartão de Crédito,3,607.38,3.0
+271,2023-05-25 12:10:12.510425,Eletrônicos,Centro-Oeste,Cartão de Débito,4,219.68,5.0
+272,2023-11-21 12:48:38.432026,Beleza,Sudeste,Cartão de Débito,3,230.56,4.0
+273,2023-06-06 22:53:56.697247,Casa e Cozinha,Norte,Pix,5,285.85,2.0
+274,2023-01-30 18:02:06.105087,Casa e Cozinha,Sudeste,Cartão de Crédito,2,71.36,5.0
+275,2023-11-18 19:14:09.708090,Moda,Sudeste,Cartão de Crédito,5,171.76,5.0
+276,2023-03-26 16:48:50.442035,Moda,Sul,Pix,1,19.55,4.0
+277,2023-05-31 13:53:29.674728,Moda,Norte,Boleto,3,409.19,4.0
+278,2023-04-02 09:06:27.322768,Beleza,Centro-Oeste,Cartão de Crédito,2,89.57,5.0
+279,2023-02-24 15:29:34.478732,Moda,Sul,Boleto,3,619.15,5.0
+280,2023-07-03 23:21:34.078398,Livros,Sudeste,Cartão de Crédito,3,223.53,5.0
+281,2023-12-07 14:58:20.917431,Esporte,Sudeste,Cartão de Crédito,4,850.06,4.0
+282,2023-08-01 04:57:50.892410,Eletrônicos,Sudeste,Cartão de Crédito,1,786.06,
+283,2023-10-29 03:46:59.349457,Casa e Cozinha,Norte,Cartão de Crédito,3,271.16,3.0
+284,2023-12-12 18:50:08.507089,Livros,Norte,Cartão de Débito,5,708.15,5.0
+285,2023-02-27 16:21:13.060884,Eletrônicos,Sul,Boleto,5,725.87,1.0
+286,2023-03-18 12:05:24.270225,Livros,Centro-Oeste,Boleto,4,888.11,5.0
+287,2023-10-25 12:21:01.050875,Livros,Sul,Cartão de Crédito,1,544.09,4.0
+288,2023-10-09 10:11:18.565471,Casa e Cozinha,Nordeste,Cartão de Crédito,1,87.54,4.0
+289,2023-12-26 10:42:32.126772,Esporte,Sudeste,Boleto,5,587.45,4.0
+290,2023-02-08 13:19:51.993327,Moda,,Cartão de Débito,2,568.11,3.0
+291,2023-01-06 03:51:47.589658,Beleza,Sudeste,Pix,4,579.94,5.0
+292,2023-06-21 12:37:49.891576,Esporte,Sul,Pix,4,286.82,5.0
+293,2023-06-22 17:46:29.324437,Beleza,Sul,Boleto,5,775.82,
+294,2023-07-27 22:57:32.877397,Casa e Cozinha,Sudeste,Cartão de Crédito,5,864.13,3.0
+295,2023-07-09 17:47:41.384487,Casa e Cozinha,Sul,Cartão de Crédito,2,207.68,5.0
+296,2023-09-16 23:01:09.057547,Casa e Cozinha,Norte,Cartão de Débito,2,93.01,5.0
+297,2023-10-19 17:54:53.744787,Eletrônicos,Norte,Pix,1,187.16,4.0
+298,2023-02-16 18:03:18.165137,Beleza,Sul,Cartão de Débito,4,741.19,1.0
+299,2023-05-29 10:53:20.667222,Esporte,Sudeste,Pix,4,613.83,5.0
+300,2023-08-27 00:16:48.840700,Esporte,Sul,Boleto,5,577.9,
+301,2023-12-09 03:24:10.208507,Livros,,Pix,1,370.59,5.0
+302,2023-03-16 09:05:15.262718,Livros,Sul,Cartão de Débito,4,526.38,4.0
+303,2023-12-31 00:00:00.000000,Livros,Nordeste,Cartão de Débito,1,287.47,4.0
+304,2023-11-19 09:48:29.424520,Casa e Cozinha,Norte,Cartão de Débito,1,437.32,3.0
+305,2023-08-19 02:50:32.527105,Esporte,Centro-Oeste,Boleto,5,716.86,5.0
+306,2023-06-13 00:37:13.861551,Beleza,Centro-Oeste,Pix,1,883.4,5.0
+307,2023-10-07 07:11:09.557964,Casa e Cozinha,Nordeste,Pix,2,840.25,3.0
+308,2023-05-04 13:25:52.293577,Eletrônicos,Sul,Cartão de Débito,2,841.47,5.0
+309,2023-06-09 01:54:05.704753,Livros,Nordeste,Pix,3,370.97,4.0
+310,2023-09-09 01:34:52.743953,Casa e Cozinha,Nordeste,Cartão de Crédito,5,429.88,
+311,2023-10-01 20:02:12.110091,Casa e Cozinha,Sudeste,Cartão de Crédito,3,639.49,4.0
+312,2023-01-11 15:00:45.037531,Eletrônicos,Norte,Cartão de Crédito,2,831.14,3.0
+313,2023-07-27 15:40:23.019182,Moda,Centro-Oeste,Pix,3,140.66,4.0
+314,2023-01-06 18:26:07.306088,Esporte,Sul,Boleto,5,284.25,4.0
+315,2023-04-08 03:32:34.628857,Beleza,Centro-Oeste,Boleto,5,138.23,2.0
+316,2023-06-05 03:10:57.547956,Moda,Centro-Oeste,Boleto,1,556.63,5.0
+317,2023-05-02 03:08:33.427856,Livros,Norte,Boleto,4,286.08,5.0
+318,2023-07-18 05:48:17.414512,Casa e Cozinha,Centro-Oeste,Cartão de Crédito,1,303.61,5.0
+319,2023-10-22 18:46:32.326939,Eletrônicos,Centro-Oeste,Cartão de Crédito,5,77.76,1.0
+320,2023-05-23 16:27:13.361134,Eletrônicos,Nordeste,Cartão de Débito,2,324.57,4.0
+321,2023-12-20 23:33:34.678899,Esporte,Norte,Pix,2,778.31,2.0
+322,2023-12-05 11:58:11.909924,Moda,Sudeste,Pix,1,221.27,5.0
+323,2023-09-10 21:17:51.893244,Esporte,Sul,Boleto,5,630.24,2.0
+324,2023-08-09 09:41:17.064220,Casa e Cozinha,Centro-Oeste,Cartão de Crédito,2,572.22,
+325,2023-09-16 23:01:09.057547,Esporte,Sul,Boleto,5,779.18,5.0
+326,2023-01-16 04:18:12.910758,Beleza,Sudeste,Cartão de Débito,2,132.07,4.0
+327,2023-06-24 06:12:18.615512,Eletrônicos,Sul,Pix,5,880.17,4.0
+328,2023-12-15 12:24:37.231025,Eletrônicos,Sudeste,,3,530.63,3.0
+329,2023-02-15 05:37:28.874061,Livros,Nordeste,Boleto,5,895.99,4.0
+330,2023-04-06 00:32:25.621351,Livros,Centro-Oeste,Cartão de Débito,5,821.69,5.0
+331,2023-06-22 17:46:29.324437,Casa e Cozinha,Sudeste,Pix,1,211.04,
+332,2023-04-03 06:57:56.897414,Beleza,Sul,Cartão de Débito,3,64.7,1.0
+333,2023-07-26 17:48:53.444537,Moda,Centro-Oeste,Cartão de Débito,4,241.24,5.0
+334,2023-09-12 02:26:31.326105,Esporte,Nordeste,Boleto,1,481.89,5.0
+335,2023-11-23 23:05:57.297748,Casa e Cozinha,Centro-Oeste,Cartão de Crédito,4,166.86,5.0
+336,2023-11-01 04:38:37.931609,Livros,Sudeste,Boleto,2,163.2,3.0
+337,2023-05-15 11:43:47.189324,Esporte,Nordeste,Cartão de Crédito,4,424.4,4.0
+338,2023-07-05 19:04:33.227689,Livros,Sul,Cartão de Débito,5,44.44,4.0
+339,2023-10-29 03:46:59.349457,Esporte,Nordeste,Cartão de Crédito,4,122.87,5.0
+340,2023-03-21 20:14:12.710592,Moda,Nordeste,Cartão de Débito,1,383.04,4.0
+341,2023-11-23 15:48:47.439532,Casa e Cozinha,Norte,Pix,1,70.87,4.0
+342,2023-11-01 11:55:47.789824,Esporte,Nordeste,Pix,4,366.13,
+343,2023-01-02 05:08:39.432860,Beleza,Nordeste,Pix,1,434.5,5.0
+344,2023-12-08 20:07:00.350291,Eletrônicos,Centro-Oeste,Boleto,1,414.37,5.0
+345,2023-08-23 16:08:00.400333,Beleza,Sul,Boleto,4,784.22,4.0
+346,2023-09-23 22:35:55.796497,Beleza,Centro-Oeste,Cartão de Débito,3,484.11,3.0
+347,2023-10-28 20:29:49.491242,Eletrônicos,Centro-Oeste,Pix,3,429.16,
+348,2023-09-26 01:36:04.804003,Beleza,Sudeste,Boleto,2,378.48,4.0
+349,2023-01-14 23:09:33.477898,Esporte,Centro-Oeste,Pix,1,738.6,3.0
+350,2023-09-20 21:44:17.214345,Esporte,Norte,Boleto,4,807.13,4.0
+351,2023-09-07 13:09:03.452877,Esporte,Norte,Cartão de Crédito,1,770.12,2.0
+352,2023-10-11 20:28:37.431192,Eletrônicos,Sudeste,Cartão de Crédito,5,611.09,4.0
+353,2023-07-18 20:22:37.130942,Beleza,Sul,Pix,1,136.57,5.0
+354,2023-03-23 08:40:02.001668,Eletrônicos,Sul,Cartão de Débito,1,260.03,
+355,2023-04-23 00:33:37.681401,Esporte,Centro-Oeste,Boleto,3,55.77,
+356,2023-07-12 18:39:19.966638,Beleza,Centro-Oeste,Boleto,4,838.78,3.0
+357,2023-12-09 17:58:29.924937,Beleza,Centro-Oeste,Cartão de Crédito,1,599.81,4.0
+358,2023-07-19 03:39:46.989157,Livros,Sul,Cartão de Crédito,3,675.53,1.0
+359,2023-02-06 03:02:33.127606,Livros,Nordeste,Cartão de Débito,2,290.74,5.0
+360,2023-09-09 23:26:22.318598,Moda,Norte,Cartão de Débito,3,763.4,4.0
+361,2023-11-25 04:14:36.730608,Casa e Cozinha,Nordeste,Cartão de Débito,3,244.75,5.0
+362,2023-08-13 15:41:35.079232,Livros,Nordeste,Pix,3,16.45,5.0
+363,2023-02-05 05:11:03.552960,Eletrônicos,Sul,Cartão de Crédito,1,348.13,4.0
+364,2023-08-28 19:59:47.989991,Livros,Nordeste,Pix,1,520.12,4.0
+365,2023-12-16 02:58:56.947456,Moda,Sudeste,Cartão de Crédito,2,438.65,
+366,2023-11-04 05:30:16.513761,Beleza,Centro-Oeste,Cartão de Crédito,5,777.94,
+367,2023-11-25 04:14:36.730608,Moda,Sudeste,Boleto,5,108.28,4.0
+368,2023-07-12 04:05:00.250208,Beleza,Norte,Cartão de Crédito,5,505.13,4.0
+369,2023-06-05 10:28:07.406171,Beleza,Centro-Oeste,Cartão de Crédito,2,468.99,
+370,2023-09-01 04:08:36.430358,Casa e Cozinha,Nordeste,Pix,5,264.03,1.0
+371,2023-12-06 17:06:51.342785,Livros,Norte,Cartão de Crédito,5,742.67,4.0
+372,2023-12-13 09:24:28.223519,Eletrônicos,Centro-Oeste,Pix,3,681.27,3.0
+373,2023-06-19 16:54:50.742285,Eletrônicos,Nordeste,Cartão de Débito,1,663.58,4.0
+374,2023-05-28 20:19:00.950792,Esporte,Sudeste,Cartão de Crédito,1,790.43,1.0
+375,2023-09-30 00:19:12.960800,Beleza,Centro-Oeste,Cartão de Crédito,3,654.66,4.0
+376,2023-08-02 10:06:30.325271,Eletrônicos,Nordeste,Pix,3,220.18,4.0
+377,2023-06-26 01:55:17.764804,Casa e Cozinha,Sudeste,Cartão de Débito,3,639.42,4.0
+378,2023-08-28 12:42:38.131776,Beleza,Norte,Boleto,1,287.32,
+379,2023-09-19 02:01:18.065054,Casa e Cozinha,Norte,Cartão de Débito,5,229.32,5.0
+380,2023-03-16 16:22:25.120934,Eletrônicos,Norte,Pix,3,79.61,5.0
+381,2023-11-30 15:23:34.178482,Eletrônicos,Norte,Cartão de Débito,2,673.47,5.0
+382,2023-02-16 10:46:08.306922,Esporte,Sul,Pix,3,644.24,2.0
+383,2023-10-30 08:55:38.782318,Eletrônicos,Centro-Oeste,Pix,4,222.53,4.0
+384,2023-12-03 16:15:12.760633,Beleza,Centro-Oeste,Boleto,3,678.2,
+385,2023-07-31 07:06:21.317764,Beleza,Sul,Cartão de Crédito,1,827.29,4.0
+386,2023-11-28 12:23:25.170975,Beleza,Nordeste,Pix,3,110.61,3.0
+387,2023-11-21 20:05:48.290241,Esporte,,Pix,4,220.88,5.0
+388,2023-11-03 00:21:37.080900,Esporte,Norte,Boleto,2,678.98,4.0
+389,2023-01-29 05:36:16.814011,Eletrônicos,Sudeste,Pix,5,257.94,4.0
+390,2023-10-18 12:46:14.311926,Moda,Nordeste,Cartão de Crédito,3,567.83,
+391,2023-11-03 22:13:06.655546,Moda,Sudeste,Boleto,4,86.83,5.0
+392,2023-05-18 05:18:15.913261,Esporte,Centro-Oeste,Cartão de Crédito,4,415.2,4.0
+393,2023-10-04 13:36:40.834028,Eletrônicos,Sudeste,Cartão de Crédito,2,669.1,
+394,2023-03-07 21:04:39.232693,Moda,Centro-Oeste,Boleto,1,622.56,5.0
+395,2023-05-24 14:18:42.935779,Eletrônicos,Sul,Pix,3,736.34,5.0
+396,2023-05-11 20:17:48.890742,Eletrônicos,Sul,Cartão de Crédito,4,791.55,2.0
+397,2023-04-14 05:15:51.793160,Eletrônicos,Norte,Cartão de Crédito,2,699.27,3.0
+398,2023-06-16 23:20:22.018348,Livros,Nordeste,Cartão de Crédito,5,609.36,5.0
+399,2023-04-19 01:50:29.524603,Beleza,Norte,,4,43.07,5.0
+400,2023-01-07 16:17:36.880733,Eletrônicos,Centro-Oeste,Boleto,2,488.45,5.0
+401,2023-06-08 04:02:36.130108,Livros,Norte,Boleto,1,48.36,3.0
+402,2023-12-07 22:15:30.775646,Esporte,Sudeste,Cartão de Débito,1,730.14,3.0
+403,2023-09-01 04:08:36.430358,Moda,Centro-Oeste,Cartão de Débito,4,298.84,5.0
+404,2023-08-20 00:42:02.101751,Beleza,Sul,,4,512.75,3.0
+405,2023-05-14 21:09:27.472894,Moda,Nordeste,Pix,3,262.31,4.0
+406,2023-08-22 03:42:11.109257,Beleza,Centro-Oeste,Cartão de Crédito,2,707.51,2.0
+407,2023-11-05 03:21:46.088407,Moda,Centro-Oeste,Pix,4,799.55,3.0
+408,2023-06-06 08:19:36.980817,Beleza,Sudeste,Cartão de Crédito,3,367.8,5.0
+409,2023-11-12 10:13:42.685571,Moda,Nordeste,Cartão de Débito,3,778.69,5.0
+410,2023-08-29 03:16:57.848206,Moda,Sul,Cartão de Débito,4,251.36,4.0
+411,2023-04-12 16:50:02.502085,Moda,Centro-Oeste,Pix,1,488.17,4.0
+412,2023-03-20 00:31:13.561301,Moda,Centro-Oeste,Cartão de Crédito,2,775.0,5.0
+413,2023-05-31 13:53:29.674728,Esporte,Sudeste,Pix,2,303.4,4.0
+414,2023-09-29 17:02:03.102585,Eletrônicos,Norte,Cartão de Débito,1,859.33,4.0
+415,2023-02-18 06:29:07.456213,Casa e Cozinha,Sul,Cartão de Crédito,4,122.86,
+416,2023-09-16 08:26:49.341117,Livros,Nordeste,Cartão de Crédito,2,31.17,3.0
+417,2023-07-29 04:06:12.310258,Casa e Cozinha,Centro-Oeste,Pix,4,815.16,
+418,2023-04-26 01:25:16.263552,Casa e Cozinha,Centro-Oeste,Boleto,4,75.75,3.0
+419,2023-10-18 05:29:04.453711,Beleza,Sul,Pix,3,892.82,5.0
+420,2023-07-29 11:23:22.168473,Eletrônicos,Norte,Cartão de Débito,1,856.99,4.0
+421,2023-12-28 13:42:41.134278,Beleza,Centro-Oeste,Cartão de Débito,4,136.26,
+422,2023-11-20 14:57:08.857381,Eletrônicos,Sul,,5,490.76,4.0
+423,2023-03-28 05:14:39.733110,Eletrônicos,Sudeste,Cartão de Débito,1,178.65,4.0
+424,2023-05-01 05:17:03.853211,Moda,Norte,Cartão de Débito,2,393.92,
+425,2023-01-04 08:08:48.440366,Esporte,,Boleto,3,69.36,4.0
+426,2023-06-01 04:27:49.391159,Moda,Centro-Oeste,Cartão de Crédito,2,213.17,4.0
+427,2023-08-17 14:24:43.236030,Esporte,Sul,Pix,2,336.5,4.0
+428,2023-01-11 07:43:35.179316,Beleza,Sudeste,Pix,1,403.2,5.0
+429,2023-08-09 09:41:17.064220,Esporte,Nordeste,Cartão de Débito,2,880.08,1.0
+430,2023-09-15 10:35:19.766472,Beleza,Sul,Pix,4,729.96,2.0
+431,2023-01-28 00:27:37.381150,Casa e Cozinha,Sul,Cartão de Débito,2,667.61,5.0
+432,2023-08-24 06:42:20.116763,Casa e Cozinha,Nordeste,Boleto,3,490.28,4.0
+433,2023-07-03 08:47:14.361968,Esporte,Sudeste,Boleto,3,758.4,
+434,2023-10-22 04:12:12.610508,Esporte,Sudeste,Cartão de Crédito,5,315.3,
+435,2023-11-06 23:04:45.237698,Beleza,Norte,Boleto,3,642.38,5.0
+436,2023-05-07 14:17:30.875729,Moda,Centro-Oeste,Boleto,2,894.5,5.0
+437,2023-02-04 14:36:43.836530,Beleza,Nordeste,Cartão de Crédito,3,293.45,5.0
+438,2023-07-07 00:13:12.660550,Moda,Nordeste,Pix,1,611.51,3.0
+439,2023-09-08 11:00:33.027522,Casa e Cozinha,Nordeste,Cartão de Débito,3,762.22,5.0
+440,2023-11-30 08:06:24.320266,Eletrônicos,Sudeste,Cartão de Débito,4,825.49,4.0
+441,2023-05-06 01:51:41.584653,Esporte,Centro-Oeste,Pix,1,650.37,4.0
+442,2023-08-10 00:15:36.780650,Moda,Norte,Cartão de Crédito,5,265.99,5.0
+443,2023-11-06 15:47:35.379482,Beleza,Sul,Pix,4,303.76,4.0
+444,2023-08-19 17:24:52.243536,Casa e Cozinha,Sul,Boleto,2,33.37,5.0
+445,2023-07-24 22:05:54.295246,Moda,Nordeste,Cartão de Crédito,2,688.38,4.0
+446,2023-05-19 10:26:55.346121,Beleza,Centro-Oeste,Cartão de Crédito,2,52.82,5.0
+447,2023-10-06 23:53:59.699749,Esporte,Sudeste,Cartão de Crédito,4,780.22,3.0
+448,2023-02-27 23:38:22.919099,Esporte,Centro-Oeste,Cartão de Débito,4,120.01,5.0
+449,2023-08-13 01:07:15.362802,Livros,Centro-Oeste,Pix,4,167.11,5.0
+450,2023-12-07 14:58:20.917431,Eletrônicos,Sudeste,Cartão de Crédito,1,436.73,5.0
+451,2023-10-24 14:29:31.476230,Livros,,Cartão de Crédito,1,668.02,4.0
+452,2023-11-03 00:21:37.080900,Casa e Cozinha,Centro-Oeste,Cartão de Crédito,2,138.02,2.0
+453,2023-01-29 20:10:36.530442,Moda,Sul,Pix,3,404.46,3.0
+454,2023-07-20 23:22:46.138448,Casa e Cozinha,Sudeste,Cartão de Débito,2,442.32,5.0
+455,2023-01-11 22:17:54.895746,Beleza,Norte,Boleto,5,202.87,
+456,2023-03-26 09:31:40.583819,Esporte,Nordeste,Cartão de Débito,1,117.27,4.0
+457,2023-03-07 13:47:29.374478,Livros,Sudeste,Cartão de Crédito,4,755.23,5.0
+458,2023-09-20 21:44:17.214345,Livros,Norte,Cartão de Débito,1,459.68,5.0
+459,2023-09-22 17:27:16.363636,Livros,Norte,Cartão de Débito,4,27.73,4.0
+460,2023-01-19 12:27:01.351125,Casa e Cozinha,Centro-Oeste,Boleto,5,725.64,5.0
+461,2023-06-30 15:12:45.638031,Esporte,Centro-Oeste,Pix,5,883.0,5.0
+462,2023-08-10 00:15:36.780650,Moda,Centro-Oeste,Pix,1,551.24,4.0
+463,2023-05-01 05:17:03.853211,Beleza,Sudeste,Cartão de Débito,4,460.78,4.0
+464,2023-07-31 21:40:41.034195,Moda,Sudeste,Cartão de Débito,5,792.4,1.0
+465,2023-11-13 08:05:12.260216,Casa e Cozinha,Nordeste,Pix,2,857.98,
+466,2023-02-23 10:20:55.045871,Beleza,Centro-Oeste,Pix,2,682.77,
+467,2023-04-30 21:59:53.994995,Livros,Norte,Boleto,4,409.23,5.0
+468,2023-05-15 19:00:57.047539,Eletrônicos,Sul,Cartão de Crédito,1,539.12,2.0
+469,2023-01-23 18:27:19.366138,Casa e Cozinha,Nordeste,Cartão de Débito,5,635.33,4.0
+470,2023-03-22 03:31:22.568807,Casa e Cozinha,Sudeste,Pix,1,186.93,3.0
+471,2023-05-18 19:52:35.629691,Esporte,Nordeste,Cartão de Débito,2,410.77,1.0
+472,2023-08-06 16:06:48.340283,Moda,Nordeste,Cartão de Débito,5,749.39,5.0
+473,2023-08-11 19:58:35.929941,Casa e Cozinha,Nordeste,Pix,1,594.43,
+474,2023-09-16 01:09:39.482902,Casa e Cozinha,Nordeste,Boleto,3,378.92,
+475,2023-02-13 09:54:29.724770,Livros,Sul,Cartão de Débito,4,602.08,5.0
+476,2023-09-26 08:53:14.662218,Livros,Centro-Oeste,Boleto,4,119.63,3.0
+477,2023-11-28 12:23:25.170975,Beleza,Norte,Pix,3,370.33,4.0
+478,2023-12-07 14:58:20.917431,Eletrônicos,Nordeste,Cartão de Crédito,2,716.92,4.0
+479,2023-04-30 21:59:53.994995,Esporte,Nordeste,Cartão de Crédito,5,210.15,5.0
+480,2023-11-15 03:48:11.409507,Eletrônicos,Nordeste,Cartão de Débito,4,179.58,5.0
+481,2023-10-15 11:54:35.729774,Beleza,Centro-Oeste,Pix,3,856.47,4.0
+482,2023-09-28 04:36:13.811509,Livros,Sudeste,Boleto,3,200.76,4.0
+483,2023-12-23 09:50:53.544620,Moda,Sudeste,Cartão de Débito,2,245.91,2.0
+484,2023-12-21 06:50:44.537114,Livros,Sul,Pix,2,873.11,4.0
+485,2023-06-22 10:29:19.466221,Esporte,Sudeste,Pix,1,665.22,4.0
+486,2023-11-19 09:48:29.424520,Livros,Nordeste,Boleto,4,634.14,3.0
+487,2023-02-02 18:53:44.687239,Esporte,Nordeste,Cartão de Débito,1,769.84,4.0
+488,2023-11-20 07:39:58.999165,Esporte,Nordeste,,3,117.5,5.0
+489,2023-10-11 13:11:27.572977,Esporte,Sul,Pix,5,639.77,5.0
+490,2023-05-01 12:34:13.711426,Beleza,Nordeste,Pix,5,460.76,2.0
+491,2023-07-12 04:05:00.250208,Esporte,Sudeste,Boleto,2,748.8,3.0
+492,2023-12-17 22:41:56.096747,Esporte,Centro-Oeste,Cartão de Débito,5,464.71,4.0
+493,2023-12-27 01:16:51.843202,Moda,Centro-Oeste,Cartão de Débito,5,563.91,4.0
+494,2023-08-11 05:24:16.213511,Eletrônicos,Norte,Cartão de Débito,5,437.8,4.0
+495,2023-03-13 00:56:26.822351,Casa e Cozinha,Sudeste,Cartão de Débito,3,438.17,4.0
+496,2023-07-19 10:56:56.847372,Eletrônicos,Nordeste,Cartão de Crédito,5,694.65,5.0
+497,2023-08-16 16:33:13.661384,Esporte,Centro-Oeste,Cartão de Crédito,5,571.28,5.0
+498,2023-06-28 04:55:26.772310,Moda,Sudeste,Cartão de Débito,5,575.44,4.0
+499,2023-11-10 07:13:33.678065,Livros,Centro-Oeste,Boleto,1,413.5,5.0
+500,2023-11-30 00:49:14.462051,Moda,Nordeste,Cartão de Crédito,3,485.03,4.0
+501,2023-10-17 07:37:34.879065,Esporte,Centro-Oeste,Pix,2,674.96,2.0
+502,2023-05-30 01:27:40.383653,Moda,Norte,Cartão de Crédito,1,745.96,5.0
+503,2023-10-04 20:53:50.692243,Moda,Norte,Pix,4,631.46,5.0
+504,2023-12-30 09:25:40.283569,Esporte,Centro-Oeste,Cartão de Débito,3,832.8,
+505,2023-12-28 13:42:41.134278,Beleza,Sudeste,Cartão de Crédito,3,740.99,5.0
+506,2023-02-21 07:20:46.038365,Moda,Sudeste,Boleto,4,512.25,
+507,2023-10-14 21:20:16.013344,Casa e Cozinha,Sudeste,Cartão de Crédito,4,609.19,
+508,2023-08-30 01:08:27.422852,Casa e Cozinha,Centro-Oeste,Cartão de Crédito,4,834.78,5.0
+509,2023-07-12 04:05:00.250208,Moda,Sudeste,Cartão de Crédito,2,562.96,4.0
+510,2023-01-09 12:00:36.030025,Beleza,Nordeste,Cartão de Débito,5,744.95,5.0
+511,2023-12-27 15:51:11.559633,Livros,Norte,Boleto,3,624.6,
+512,2023-04-13 14:41:32.076730,Esporte,Nordeste,Cartão de Crédito,5,503.46,5.0
+513,2023-06-01 11:44:59.249374,Casa e Cozinha,Sudeste,Boleto,5,229.03,3.0
+514,2023-06-04 19:53:47.689741,Livros,Nordeste,Cartão de Débito,4,392.01,5.0
+515,2023-03-07 13:47:29.374478,Moda,Sudeste,Pix,2,871.45,3.0
+516,2023-12-17 15:24:46.238532,Livros,Centro-Oeste,Cartão de Crédito,1,597.12,4.0
+517,2023-11-28 19:40:35.029190,Eletrônicos,Nordeste,Boleto,2,514.49,4.0
+518,2023-05-15 19:00:57.047539,Casa e Cozinha,Centro-Oeste,Boleto,5,840.67,5.0
+519,2023-09-23 15:18:45.938281,Moda,Centro-Oeste,Cartão de Débito,2,534.06,5.0
+520,2023-02-20 09:29:16.463719,Esporte,Sul,Cartão de Crédito,4,480.58,4.0
+521,2023-01-28 07:44:47.239366,Beleza,Sudeste,,1,686.99,3.0
+522,2023-08-05 10:58:08.907422,Moda,Norte,Boleto,4,645.71,4.0
+523,2023-01-12 12:52:14.612176,Esporte,Sudeste,Cartão de Crédito,1,185.95,5.0
+524,2023-12-15 19:41:47.089241,Beleza,Norte,Pix,5,432.11,4.0
+525,2023-02-22 05:12:15.613010,Beleza,Sudeste,Boleto,1,433.18,4.0
+526,2023-07-17 22:31:07.556296,Moda,Centro-Oeste,Boleto,1,349.73,3.0
+527,2023-08-17 14:24:43.236030,Livros,Nordeste,Pix,1,472.8,4.0
+528,2023-11-25 04:14:36.730608,Livros,Nordeste,Pix,2,380.6,4.0
+529,2023-05-25 04:53:02.652210,Beleza,Sul,Cartão de Débito,2,191.42,5.0
+530,2023-05-19 03:09:45.487906,Livros,Norte,Cartão de Crédito,5,379.94,2.0
+531,2023-09-09 08:52:02.602168,Eletrônicos,Norte,Cartão de Crédito,1,78.97,5.0
+532,2023-09-29 09:44:53.244370,Beleza,Norte,Cartão de Débito,3,524.57,4.0
+533,2023-11-07 20:56:14.812343,Beleza,Centro-Oeste,Boleto,5,770.48,4.0
+534,2023-04-28 04:25:25.271059,Esporte,Norte,,1,656.88,4.0
+535,2023-04-16 08:16:00.800667,Livros,Nordeste,Pix,1,333.95,5.0
+536,2023-02-27 09:04:03.202668,Beleza,Centro-Oeste,Pix,2,92.06,
+537,2023-06-03 00:10:48.540450,Eletrônicos,Sudeste,Boleto,5,193.9,
+538,2023-09-07 20:26:13.311092,Esporte,Norte,Pix,1,497.76,5.0
+539,2023-10-09 17:28:28.423686,Moda,Norte,Pix,1,198.25,4.0
+540,2023-10-11 05:54:17.714762,Beleza,Sudeste,Cartão de Débito,5,496.42,5.0
+541,2023-12-13 02:07:18.365304,Eletrônicos,Norte,Boleto,3,219.97,5.0
+542,2023-02-10 09:02:51.142618,Casa e Cozinha,Sudeste,Cartão de Crédito,5,766.3,3.0
+543,2023-01-18 07:18:21.918265,Eletrônicos,Centro-Oeste,Cartão de Débito,5,366.59,5.0
+544,2023-07-27 15:40:23.019182,Eletrônicos,Nordeste,Cartão de Débito,3,232.31,4.0
+545,2023-07-23 16:57:14.862385,Esporte,Sudeste,Cartão de Crédito,5,733.91,3.0
+546,2023-02-22 05:12:15.613010,Moda,Sul,Cartão de Débito,1,318.41,4.0
+547,2023-09-05 02:51:44.587155,Casa e Cozinha,,Boleto,5,113.67,4.0
+548,2023-12-22 19:16:33.828190,Livros,Norte,Pix,3,519.81,4.0
+549,2023-01-24 23:35:58.798999,Livros,Centro-Oeste,Boleto,4,529.68,4.0
+550,2023-09-26 16:10:24.520433,Eletrônicos,Centro-Oeste,Cartão de Crédito,5,647.51,3.0
+551,2023-03-03 07:47:11.359466,Esporte,Sudeste,Cartão de Crédito,2,227.59,3.0
+552,2023-08-20 15:16:21.818181,Esporte,,Cartão de Débito,1,407.74,5.0
+553,2023-01-14 23:09:33.477898,Livros,Sul,Boleto,1,264.9,5.0
+554,2023-12-20 23:33:34.678899,Casa e Cozinha,Centro-Oeste,Boleto,2,86.64,4.0
+555,2023-07-18 20:22:37.130942,Moda,Norte,Cartão de Crédito,2,790.8,2.0
+556,2023-05-23 16:27:13.361134,Casa e Cozinha,Norte,Boleto,5,660.05,3.0
+557,2023-10-22 11:29:22.468723,Beleza,Nordeste,Cartão de Crédito,2,281.79,
+558,2023-11-11 05:05:03.252710,Beleza,Centro-Oeste,Boleto,4,545.45,4.0
+559,2023-08-12 03:15:45.788156,Moda,Sudeste,Boleto,3,193.12,4.0
+560,2023-08-26 16:59:38.982485,Livros,Norte,Boleto,2,802.86,2.0
+561,2023-10-21 13:37:52.894078,Moda,Nordeste,Cartão de Crédito,2,116.69,5.0
+562,2023-04-19 09:07:39.382819,Esporte,Centro-Oeste,Cartão de Débito,4,18.4,4.0
+563,2023-10-22 18:46:32.326939,Beleza,Centro-Oeste,Boleto,1,459.28,4.0
+564,2023-07-22 11:48:35.429524,Eletrônicos,Centro-Oeste,Cartão de Crédito,1,531.07,3.0
+565,2023-04-23 22:25:07.256046,Eletrônicos,Centro-Oeste,Cartão de Crédito,5,527.38,4.0
+566,2023-11-09 23:56:23.819849,Livros,Centro-Oeste,Boleto,4,63.24,5.0
+567,2023-12-14 14:33:07.656380,Esporte,,Boleto,3,292.93,5.0
+568,2023-07-24 22:05:54.295246,Casa e Cozinha,Nordeste,Cartão de Débito,3,456.79,5.0
+569,2023-01-28 00:27:37.381150,Esporte,Centro-Oeste,Cartão de Crédito,4,206.67,5.0
+570,2023-07-31 14:23:31.175979,Eletrônicos,Sul,Cartão de Crédito,3,787.27,3.0
+571,2023-06-13 15:11:33.577981,Eletrônicos,Sul,Pix,1,92.09,5.0
+572,2023-08-10 22:07:06.355296,Beleza,Nordeste,Cartão de Crédito,3,446.34,5.0
+573,2023-09-21 12:18:36.930775,Esporte,Sudeste,Cartão de Débito,3,626.9,4.0
+574,2023-01-13 03:26:34.328607,Esporte,Sudeste,Pix,4,246.65,5.0
+575,2023-08-13 08:24:25.221017,Eletrônicos,Sudeste,Pix,4,567.45,3.0
+576,2023-06-02 02:19:18.965804,Casa e Cozinha,Sul,Pix,3,749.01,4.0
+577,2023-10-18 20:03:24.170141,Livros,Sudeste,Boleto,2,183.45,5.0
+578,2023-12-21 14:07:54.395329,Livros,Norte,Boleto,4,826.74,5.0
+579,2023-10-09 17:28:28.423686,Esporte,Centro-Oeste,Cartão de Crédito,5,504.9,5.0
+580,2023-05-20 15:35:34.778982,Livros,Sul,Pix,5,279.82,3.0
+581,2023-08-10 22:07:06.355296,Eletrônicos,Nordeste,Cartão de Débito,1,396.31,5.0
+582,2023-08-16 23:50:23.519599,Eletrônicos,Nordeste,Boleto,3,291.29,4.0
+583,2023-10-08 12:19:48.990825,Esporte,Centro-Oeste,Cartão de Débito,2,656.72,4.0
+584,2023-10-03 15:45:11.259382,Esporte,Sul,Cartão de Débito,1,719.73,
+585,2023-04-29 02:16:54.845704,Beleza,Sudeste,Boleto,3,752.15,5.0
+586,2023-09-25 18:18:54.945788,Esporte,Sudeste,Boleto,4,887.4,3.0
+587,2023-03-19 09:56:53.844870,Casa e Cozinha,Norte,Boleto,5,715.29,5.0
+588,2023-08-03 22:32:19.616346,Livros,Norte,Boleto,2,547.22,3.0
+589,2023-05-17 07:26:46.338615,Esporte,Sudeste,Pix,5,315.21,1.0
+590,2023-01-03 17:34:28.723936,Moda,Nordeste,Pix,4,496.97,4.0
+591,2023-09-07 20:26:13.311092,Beleza,Nordeste,Pix,3,51.35,
+592,2023-08-30 22:59:56.997497,Moda,Norte,Pix,4,674.17,3.0
+593,2023-09-23 22:35:55.796497,Eletrônicos,Centro-Oeste,Cartão de Crédito,4,409.67,5.0
+594,2023-11-09 02:04:54.245204,Livros,Sudeste,Pix,5,32.72,3.0
+595,2023-12-13 16:41:38.081734,Esporte,,Boleto,2,70.32,5.0
+596,2023-11-05 03:21:46.088407,Moda,Norte,Cartão de Débito,4,357.91,4.0
+597,2023-04-24 05:42:17.114261,Livros,,Pix,5,531.33,5.0
+598,2023-11-27 07:14:45.738115,Eletrônicos,Sudeste,Cartão de Crédito,2,425.82,4.0
+599,2023-02-14 00:28:49.441201,Casa e Cozinha,Nordeste,,3,563.0,5.0
+600,2023-03-09 16:47:38.381984,Beleza,Centro-Oeste,Cartão de Débito,3,440.06,
+601,2023-02-23 10:20:55.045871,Livros,Centro-Oeste,Cartão de Débito,1,600.61,5.0
+602,2023-09-16 15:43:59.199332,Livros,Sudeste,Pix,5,208.93,4.0
+603,2023-01-19 19:44:11.209341,Casa e Cozinha,Sul,Cartão de Débito,2,114.87,
+604,2023-09-08 18:17:42.885738,Livros,Norte,Pix,4,542.84,1.0
+605,2023-08-30 01:08:27.422852,Eletrônicos,Norte,Pix,3,443.95,5.0
+606,2023-07-28 20:49:02.452043,Eletrônicos,Sudeste,Boleto,2,38.78,5.0
+607,2023-02-01 13:45:05.254378,Casa e Cozinha,Sul,Boleto,5,351.73,2.0
+608,2023-12-07 14:58:20.917431,Beleza,Nordeste,Cartão de Crédito,1,108.92,4.0
+609,2023-06-04 19:53:47.689741,Esporte,Sudeste,Boleto,3,485.25,4.0
+610,2023-04-27 13:51:05.554628,Moda,Sudeste,,2,365.26,5.0
+611,2023-05-03 15:34:22.718932,Esporte,Norte,Pix,2,557.64,5.0
+612,2023-09-07 13:09:03.452877,Livros,Sudeste,Boleto,2,727.96,4.0
+613,2023-06-06 22:53:56.697247,Moda,Sudeste,Pix,5,280.21,4.0
+614,2023-05-25 04:53:02.652210,Casa e Cozinha,Sudeste,Pix,5,866.46,4.0
+615,2023-08-03 22:32:19.616346,Casa e Cozinha,,Boleto,5,489.04,4.0
+616,2023-08-22 18:16:30.825688,Beleza,Nordeste,,4,562.19,3.0
+617,2023-11-14 13:13:51.693077,Moda,Nordeste,Cartão de Crédito,2,617.4,5.0
+618,2023-10-30 08:55:38.782318,Eletrônicos,Sudeste,Cartão de Débito,3,605.06,1.0
+619,2023-07-25 05:23:04.153461,Moda,Norte,Cartão de Débito,5,467.21,5.0
+620,2023-08-05 10:58:08.907422,Livros,Nordeste,Boleto,5,394.46,5.0
+621,2023-01-25 21:27:28.373644,Eletrônicos,Nordeste,Cartão de Crédito,2,62.6,4.0
+622,2023-12-21 14:07:54.395329,Casa e Cozinha,Nordeste,Pix,5,34.55,5.0
+623,2023-12-03 08:58:02.902418,Moda,Norte,Cartão de Débito,4,331.8,4.0
+624,2023-12-01 05:57:53.894912,Esporte,Norte,Pix,4,310.29,4.0
+625,2023-05-19 10:26:55.346121,Beleza,Sudeste,Cartão de Débito,5,358.11,3.0
+626,2023-01-01 00:00:00.000000,Esporte,Centro-Oeste,Boleto,2,137.46,4.0
+627,2023-01-16 04:18:12.910758,Beleza,Nordeste,Cartão de Crédito,2,668.28,4.0
+628,2023-07-27 15:40:23.019182,Livros,Centro-Oeste,Cartão de Débito,2,773.41,1.0
+629,2023-08-06 08:49:38.482068,Esporte,Norte,Cartão de Crédito,1,845.76,4.0
+630,2023-05-17 00:09:36.480400,Moda,Norte,Pix,5,450.74,3.0
+631,2023-09-25 03:44:35.229357,Moda,Norte,Boleto,2,635.27,4.0
+632,2023-05-28 20:19:00.950792,Esporte,Centro-Oeste,Cartão de Crédito,4,772.16,3.0
+633,2023-01-11 00:26:25.321100,Moda,Norte,Boleto,3,385.19,3.0
+634,2023-01-29 12:53:26.672226,Livros,Sudeste,Cartão de Crédito,3,288.83,3.0
+635,2023-11-29 10:14:54.745621,Eletrônicos,Norte,Pix,2,844.0,
+636,2023-02-16 10:46:08.306922,Livros,Sul,Pix,3,471.37,1.0
+637,2023-03-17 14:13:54.695579,Beleza,Centro-Oeste,Boleto,3,455.07,5.0
+638,2023-07-24 07:31:34.578815,Livros,Sul,Pix,1,172.9,3.0
+639,2023-05-13 16:00:48.040033,Beleza,Norte,Cartão de Débito,4,110.72,
+640,2023-02-05 12:28:13.411175,Moda,Sudeste,Cartão de Crédito,4,760.26,3.0
+641,2023-08-22 18:16:30.825688,Eletrônicos,Nordeste,Pix,1,558.51,
+642,2023-03-23 01:22:52.143452,Moda,Norte,Cartão de Débito,1,303.35,5.0
+643,2023-11-23 23:05:57.297748,Casa e Cozinha,Sudeste,Boleto,3,184.69,1.0
+644,2023-03-13 08:13:36.680567,Moda,Centro-Oeste,Cartão de Débito,5,506.62,5.0
+645,2023-04-28 18:59:44.987489,Beleza,Sul,Boleto,3,531.77,4.0
+646,2023-10-28 05:55:29.774812,Moda,,Boleto,1,198.19,4.0
+647,2023-08-20 07:59:11.959966,Moda,Sul,Cartão de Crédito,4,768.49,5.0
+648,2023-05-02 10:25:43.286071,Eletrônicos,Centro-Oeste,Cartão de Crédito,3,89.57,
+649,2023-07-09 03:13:21.668056,Moda,Sudeste,Cartão de Débito,5,330.14,4.0
+650,2023-08-21 13:07:51.392827,Eletrônicos,Centro-Oeste,Cartão de Crédito,3,617.14,4.0
+651,2023-10-06 16:36:49.841534,Esporte,Sul,Cartão de Crédito,2,257.6,5.0
+652,2023-09-16 15:43:59.199332,Casa e Cozinha,Norte,Cartão de Crédito,3,747.49,5.0
+653,2023-06-25 04:03:48.190158,Eletrônicos,Nordeste,Cartão de Débito,1,669.78,5.0
+654,2023-01-23 11:10:09.507923,Beleza,Centro-Oeste,Pix,4,713.29,5.0
+655,2023-05-12 18:09:18.465387,Esporte,Centro-Oeste,Cartão de Crédito,4,120.41,4.0
+656,2023-01-31 23:10:45.537948,Eletrônicos,Sudeste,Cartão de Crédito,1,139.38,
+657,2023-08-20 15:16:21.818181,Eletrônicos,Sudeste,Cartão de Débito,2,268.53,3.0
+658,2023-08-12 17:50:05.504587,Casa e Cozinha,Centro-Oeste,Pix,1,473.5,4.0
+659,2023-09-02 09:17:15.863219,Beleza,Sul,Cartão de Crédito,3,676.99,4.0
+660,2023-01-30 10:44:56.246872,Livros,Nordeste,Boleto,1,755.33,5.0
+661,2023-08-30 22:59:56.997497,Livros,Sudeste,Cartão de Débito,1,638.34,1.0
+662,2023-09-18 11:26:58.348623,Eletrônicos,Sul,Cartão de Crédito,2,836.81,5.0
+663,2023-05-12 18:09:18.465387,Moda,,Cartão de Crédito,3,668.79,4.0
+664,2023-05-16 09:35:16.763969,Beleza,Sudeste,Boleto,5,286.05,4.0
+665,2023-03-17 06:56:44.837364,Esporte,Sul,Boleto,5,249.6,5.0
+666,2023-02-20 02:12:06.605504,Moda,Sul,Cartão de Débito,4,631.13,4.0
+667,2023-10-26 10:12:30.625521,Moda,Nordeste,Cartão de Débito,1,185.69,2.0
+668,2023-11-06 08:30:25.521267,Beleza,Nordeste,Boleto,4,97.05,3.0
+669,2023-06-14 05:45:53.294412,Eletrônicos,Norte,Cartão de Débito,2,486.02,
+670,2023-08-19 02:50:32.527105,Eletrônicos,Sul,Boleto,5,742.15,2.0
+671,2023-12-09 17:58:29.924937,Eletrônicos,Sul,Cartão de Crédito,1,104.72,4.0
+672,2023-01-25 06:53:08.657214,Eletrônicos,Nordeste,Boleto,2,715.82,4.0
+673,2023-02-10 01:45:41.284403,Livros,Sudeste,Boleto,2,733.24,4.0
+674,2023-08-30 15:42:47.139282,Eletrônicos,Sudeste,Pix,1,441.81,1.0
+675,2023-09-30 22:10:42.535446,Livros,Centro-Oeste,Boleto,2,65.72,4.0
+676,2023-02-11 14:11:30.575479,Livros,Nordeste,Boleto,1,169.51,4.0
+677,2023-02-25 13:21:04.053377,Eletrônicos,Centro-Oeste,Pix,1,641.07,
+678,2023-08-27 00:16:48.840700,Casa e Cozinha,Nordeste,Cartão de Débito,3,644.92,3.0
+679,2023-10-26 10:12:30.625521,Esporte,Norte,Pix,4,810.04,4.0
+680,2023-01-21 15:27:10.358632,Moda,Sul,Cartão de Crédito,2,530.68,4.0
+681,2023-06-15 10:54:32.727272,Livros,Norte,Pix,2,124.84,4.0
+682,2023-01-16 18:52:32.627189,Beleza,Nordeste,Cartão de Crédito,3,122.45,5.0
+683,2023-03-03 22:21:31.075896,Beleza,Sul,Cartão de Débito,3,653.2,4.0
+684,2023-02-07 22:45:32.276897,Esporte,Sudeste,Pix,3,177.65,4.0
+685,2023-01-13 18:00:54.045037,Beleza,Sudeste,Pix,5,305.62,5.0
+686,2023-02-03 09:28:04.403669,Casa e Cozinha,Centro-Oeste,Cartão de Débito,5,446.18,4.0
+687,2023-08-19 17:24:52.243536,Beleza,Nordeste,Cartão de Crédito,5,36.92,4.0
+688,2023-09-15 03:18:09.908256,Moda,Nordeste,Pix,1,235.2,3.0
+689,2023-01-29 12:53:26.672226,Moda,Sudeste,Cartão de Crédito,2,375.98,3.0
+690,2023-09-30 22:10:42.535446,Livros,Norte,Pix,4,262.48,1.0
+691,2023-04-19 23:41:59.099249,Eletrônicos,,Boleto,1,135.69,3.0
+692,2023-09-30 22:10:42.535446,Casa e Cozinha,Norte,Pix,2,659.29,5.0
+693,2023-03-27 00:06:00.300250,Livros,Norte,Cartão de Débito,2,734.64,5.0
+694,2023-07-22 04:31:25.571309,Casa e Cozinha,Sudeste,Cartão de Débito,3,242.87,4.0
+695,2023-01-28 22:19:06.955796,Eletrônicos,Sudeste,Cartão de Crédito,3,700.36,4.0
+696,2023-07-23 16:57:14.862385,Beleza,Sudeste,Pix,1,356.21,3.0
+697,2023-01-19 05:09:51.492910,Beleza,Centro-Oeste,Cartão de Crédito,3,463.42,4.0
+698,2023-07-12 04:05:00.250208,Eletrônicos,Norte,Cartão de Crédito,2,772.56,2.0
+699,2023-11-23 01:14:27.723102,Livros,Nordeste,Boleto,3,678.71,
+700,2023-11-09 02:04:54.245204,Eletrônicos,Sul,Boleto,5,727.53,5.0
+701,2023-07-03 01:30:04.503753,Esporte,Centro-Oeste,Cartão de Débito,3,136.11,
+702,2023-07-26 17:48:53.444537,Moda,Nordeste,Cartão de Crédito,2,76.7,5.0
+703,2023-06-11 19:28:34.428690,Livros,,Cartão de Débito,1,805.66,4.0
+704,2023-09-12 02:26:31.326105,Casa e Cozinha,Sudeste,Pix,4,358.23,4.0
+705,2023-07-15 12:13:48.690575,Esporte,Norte,Cartão de Crédito,3,269.77,3.0
+706,2023-03-12 10:22:07.105921,Livros,Sul,Cartão de Crédito,2,656.36,4.0
+707,2023-06-08 18:36:55.846538,Eletrônicos,Centro-Oeste,Pix,4,755.23,
+708,2023-04-15 17:41:41.084236,Eletrônicos,Centro-Oeste,Pix,4,778.3,2.0
+709,2023-11-21 12:48:38.432026,Eletrônicos,Sul,Cartão de Débito,5,294.66,5.0
+710,2023-06-15 10:54:32.727272,Eletrônicos,Nordeste,Cartão de Débito,4,769.21,4.0
+711,2023-12-01 05:57:53.894912,Casa e Cozinha,Nordeste,Pix,2,51.23,5.0
+712,2023-11-29 17:32:04.603836,Esporte,Centro-Oeste,Cartão de Débito,2,58.95,
+713,2023-08-29 17:51:17.564637,Beleza,Centro-Oeste,Pix,3,566.81,5.0
+714,2023-03-17 06:56:44.837364,Moda,Sudeste,Cartão de Crédito,3,70.85,5.0
+715,2023-01-14 23:09:33.477898,Casa e Cozinha,Nordeste,Cartão de Crédito,3,302.28,4.0
+716,2023-12-14 07:15:57.798165,Casa e Cozinha,Sul,Boleto,4,610.39,5.0
+717,2023-03-06 15:55:59.799833,Beleza,Nordeste,Cartão de Crédito,4,313.48,
+718,2023-03-14 06:05:06.255212,Beleza,Sudeste,Pix,5,173.95,5.0
+719,2023-11-24 13:40:17.014178,Moda,Centro-Oeste,Cartão de Débito,3,264.0,5.0
+720,2023-04-16 22:50:20.517097,Moda,,Boleto,1,419.95,5.0
+721,2023-02-02 04:19:24.970809,Beleza,Sudeste,Cartão de Débito,5,435.72,5.0
+722,2023-09-09 23:26:22.318598,Eletrônicos,Sul,Pix,1,707.96,4.0
+723,2023-01-15 06:26:43.336113,Casa e Cozinha,Centro-Oeste,Cartão de Crédito,4,678.89,5.0
+724,2023-04-13 00:07:12.360300,Livros,Norte,Boleto,5,419.28,4.0
+725,2023-11-15 11:05:21.267723,Moda,Centro-Oeste,Pix,5,763.42,2.0
+726,2023-09-01 18:42:56.146788,Moda,Norte,Boleto,2,116.1,4.0
+727,2023-01-03 03:00:09.007506,Beleza,Sudeste,Boleto,4,240.99,4.0
+728,2023-07-09 10:30:31.526271,Esporte,Sudeste,Cartão de Crédito,4,747.76,3.0
+729,2023-08-06 23:23:58.198498,Livros,Centro-Oeste,Pix,5,349.52,3.0
+730,2023-04-02 16:23:37.180984,Livros,Nordeste,Cartão de Débito,4,883.35,4.0
+731,2023-07-13 16:30:49.541284,Moda,Norte,Boleto,5,427.63,3.0
+732,2023-01-17 16:44:02.201834,Eletrônicos,Sul,Boleto,2,715.86,4.0
+733,2023-08-09 02:24:07.206005,Esporte,Centro-Oeste,Cartão de Débito,5,371.04,5.0
+734,2023-06-09 09:11:15.562969,Livros,Sul,Pix,4,391.08,
+735,2023-05-24 14:18:42.935779,Moda,Centro-Oeste,Boleto,4,353.85,5.0
+736,2023-01-09 04:43:26.171809,Livros,Nordeste,Boleto,5,651.38,
+737,2023-01-24 09:01:39.082568,Esporte,Nordeste,,5,499.55,5.0
+738,2023-04-21 12:07:48.390325,Esporte,Nordeste,Pix,5,850.24,4.0
+739,2023-07-21 21:14:15.713094,Casa e Cozinha,Nordeste,Pix,3,237.04,5.0
+740,2023-06-09 09:11:15.562969,Beleza,Sudeste,Cartão de Débito,4,104.0,5.0
+741,2023-07-31 21:40:41.034195,Beleza,Sudeste,Pix,4,363.04,4.0
+742,2023-09-25 18:18:54.945788,Moda,Norte,Pix,3,560.79,1.0
+743,2023-11-09 16:39:13.961634,Esporte,Sul,Cartão de Crédito,5,776.81,5.0
+744,2023-11-08 11:30:34.528773,Casa e Cozinha,Centro-Oeste,Cartão de Débito,2,321.38,1.0
+745,2023-10-06 16:36:49.841534,Casa e Cozinha,Centro-Oeste,Boleto,5,593.6,5.0
+746,2023-08-16 09:16:03.803169,Livros,Sudeste,Pix,5,324.93,3.0
+747,2023-04-20 21:33:28.673894,Livros,Centro-Oeste,Boleto,3,561.24,5.0
+748,2023-09-02 09:17:15.863219,Casa e Cozinha,,Boleto,4,798.06,4.0
+749,2023-08-13 01:07:15.362802,Livros,Norte,Cartão de Crédito,5,219.75,1.0
+750,2023-11-12 02:56:32.827356,Esporte,Sul,,4,372.75,4.0
+751,2023-05-27 22:27:31.376146,Eletrônicos,,Cartão de Débito,1,894.04,5.0
+752,2023-01-09 04:43:26.171809,Esporte,Nordeste,Pix,4,783.67,5.0
+753,2023-08-05 10:58:08.907422,Casa e Cozinha,Nordeste,Boleto,2,514.71,5.0
+754,2023-11-19 09:48:29.424520,Casa e Cozinha,Nordeste,Cartão de Débito,2,472.22,4.0
+755,2023-01-26 19:18:57.948290,Esporte,Norte,Pix,5,266.87,5.0
+756,2023-02-07 22:45:32.276897,Livros,Centro-Oeste,Boleto,4,472.73,4.0
+757,2023-09-04 05:00:15.012510,Livros,Sul,Boleto,5,765.64,4.0
+758,2023-06-12 17:20:04.003336,Beleza,Nordeste,Cartão de Crédito,3,621.38,3.0
+759,2023-02-13 17:11:39.582985,Casa e Cozinha,Nordeste,Cartão de Crédito,2,271.69,5.0
+760,2023-01-08 06:51:56.597164,Moda,,Cartão de Crédito,5,193.3,4.0
+761,2023-01-21 00:52:50.642201,Beleza,Sul,Boleto,3,249.71,3.0
+762,2023-03-12 10:22:07.105921,Livros,Nordeste,Pix,5,165.24,5.0
+763,2023-02-02 18:53:44.687239,Esporte,Sul,Cartão de Crédito,4,99.64,5.0
+764,2023-12-21 21:25:04.253544,Livros,,Pix,4,385.94,4.0
+765,2023-02-03 09:28:04.403669,Esporte,,Cartão de Crédito,4,115.27,2.0
+766,2023-03-10 21:56:17.814845,Beleza,Norte,Cartão de Débito,4,167.14,4.0
+767,2023-02-03 09:28:04.403669,Casa e Cozinha,Sul,Cartão de Débito,1,499.38,4.0
+768,2023-01-11 00:26:25.321100,Livros,Norte,Cartão de Crédito,3,160.67,5.0
+769,2023-07-08 19:56:11.809841,Esporte,Sul,Boleto,3,71.53,4.0
+770,2023-08-15 18:41:44.086738,Casa e Cozinha,Norte,Cartão de Crédito,4,295.89,5.0
+771,2023-06-30 07:55:35.779816,Moda,Norte,Cartão de Crédito,1,209.98,5.0
+772,2023-05-09 17:17:39.883236,Esporte,Sul,Boleto,4,471.05,4.0
+773,2023-07-05 19:04:33.227689,Beleza,Centro-Oeste,Cartão de Débito,1,105.59,
+774,2023-07-29 18:40:32.026688,Moda,Norte,Pix,4,680.32,4.0
+775,2023-04-06 07:49:35.479566,Moda,Nordeste,Cartão de Crédito,2,817.02,4.0
+776,2023-09-23 22:35:55.796497,Eletrônicos,Centro-Oeste,Boleto,2,672.94,4.0
+777,2023-07-20 16:05:36.280233,Livros,Sul,Cartão de Crédito,5,486.55,3.0
+778,2023-03-25 18:57:20.867389,Esporte,Centro-Oeste,Boleto,4,776.69,3.0
+779,2023-07-09 03:13:21.668056,Moda,Sudeste,Pix,3,630.0,4.0
+780,2023-06-06 08:19:36.980817,Eletrônicos,Sudeste,Pix,5,24.34,5.0
+781,2023-09-13 14:52:20.617180,Beleza,Norte,Cartão de Débito,2,363.77,
+782,2023-04-16 22:50:20.517097,Casa e Cozinha,Norte,Boleto,4,768.09,5.0
+783,2023-09-07 13:09:03.452877,Esporte,Nordeste,Boleto,5,321.09,3.0
+784,2023-12-19 03:50:35.529608,Moda,Centro-Oeste,Cartão de Débito,4,46.17,5.0
+785,2023-08-19 02:50:32.527105,Livros,Sudeste,Cartão de Débito,2,675.37,5.0
+786,2023-09-30 14:53:32.677231,Eletrônicos,Norte,Boleto,5,724.8,5.0
+787,2023-03-15 11:13:45.688073,Moda,Centro-Oeste,Cartão de Débito,2,157.13,5.0
+788,2023-06-14 13:03:03.152627,Livros,Norte,Pix,1,490.55,5.0
+789,2023-11-19 17:05:39.282735,Moda,Norte,Cartão de Crédito,2,184.88,4.0
+790,2023-03-11 05:13:27.673060,Esporte,Sudeste,Pix,4,651.52,5.0
+791,2023-06-16 01:28:52.443703,Esporte,Sudeste,Cartão de Débito,3,255.32,4.0
+792,2023-10-06 23:53:59.699749,Esporte,Norte,Boleto,2,294.85,
+793,2023-01-02 12:25:49.291075,Beleza,Sul,Boleto,3,762.8,3.0
+794,2023-05-22 18:35:43.786488,Beleza,Norte,Pix,1,436.55,1.0
+795,2023-01-23 11:10:09.507923,Eletrônicos,Norte,Boleto,5,607.73,3.0
+796,2023-01-01 21:51:29.574645,Esporte,Nordeste,Cartão de Débito,5,371.1,5.0
+797,2023-07-15 19:30:58.548790,Livros,Nordeste,Pix,3,278.74,4.0
+798,2023-02-05 12:28:13.411175,Moda,Nordeste,Boleto,5,568.55,4.0
+799,2023-09-25 03:44:35.229357,Casa e Cozinha,Sul,Cartão de Crédito,2,152.05,
+800,2023-06-02 16:53:38.682235,Livros,Sul,Cartão de Crédito,3,345.1,
+801,2023-10-15 04:37:25.871559,Beleza,Norte,Cartão de Débito,4,200.0,4.0
+802,2023-06-23 22:55:08.757297,Beleza,Nordeste,Boleto,2,630.78,4.0
+803,2023-02-28 14:12:42.635529,Livros,Sul,Cartão de Débito,2,850.62,5.0
+804,2023-09-14 20:01:00.050041,Beleza,Sudeste,Pix,2,896.03,
+805,2023-08-05 18:15:18.765638,Esporte,Norte,Cartão de Crédito,4,413.49,4.0
+806,2023-11-15 11:05:21.267723,Eletrônicos,Centro-Oeste,Pix,1,238.49,5.0
+807,2023-02-22 05:12:15.613010,Moda,Norte,Boleto,5,406.9,4.0
+808,2023-04-09 15:58:23.919933,Eletrônicos,Centro-Oeste,Cartão de Débito,3,764.83,5.0
+809,2023-12-13 09:24:28.223519,Moda,Nordeste,Cartão de Débito,1,197.32,5.0
+810,2023-09-11 11:52:11.609674,Moda,Centro-Oeste,Cartão de Débito,3,857.6,4.0
+811,2023-08-08 11:49:47.489574,Eletrônicos,Nordeste,Pix,5,317.55,2.0
+812,2023-03-10 00:04:48.240200,Livros,,Cartão de Crédito,4,887.44,
+813,2023-06-11 04:54:14.712260,Moda,Centro-Oeste,Pix,2,757.17,5.0
+814,2023-02-04 00:02:24.120100,Eletrônicos,Norte,Pix,2,730.58,3.0
+815,2023-02-12 04:45:50.291909,Moda,Nordeste,,4,296.35,5.0
+816,2023-06-19 09:37:40.884070,Casa e Cozinha,Norte,Boleto,1,22.77,5.0
+817,2023-01-01 00:00:00.000000,Livros,Sul,Boleto,1,353.19,4.0
+818,2023-01-28 00:27:37.381150,Esporte,Nordeste,Cartão de Crédito,3,282.1,5.0
+819,2023-07-18 05:48:17.414512,Moda,Centro-Oeste,Cartão de Crédito,4,48.1,5.0
+820,2023-04-07 20:15:24.770642,Casa e Cozinha,Nordeste,Boleto,1,462.25,
+821,2023-02-11 21:28:40.433694,Esporte,Norte,Boleto,4,371.68,2.0
+822,2023-09-14 05:26:40.333611,Esporte,Sudeste,Cartão de Crédito,5,576.58,3.0
+823,2023-03-20 07:48:23.419516,Moda,Nordeste,Cartão de Débito,2,564.75,3.0
+824,2023-10-01 12:45:02.251876,Eletrônicos,Centro-Oeste,Cartão de Crédito,2,121.86,5.0
+825,2023-07-29 04:06:12.310258,Moda,Sul,Cartão de Crédito,2,879.61,5.0
+826,2023-01-03 17:34:28.723936,Casa e Cozinha,Sudeste,Cartão de Crédito,4,180.43,5.0
+827,2023-03-20 22:22:43.135946,Esporte,Sul,Boleto,4,409.07,5.0
+828,2023-02-21 21:55:05.754795,Moda,Nordeste,Cartão de Débito,3,446.98,4.0
+829,2023-09-30 07:36:22.819015,Eletrônicos,Norte,Cartão de Crédito,2,734.56,
+830,2023-01-04 15:25:58.298582,Moda,Norte,Boleto,3,102.82,4.0
+831,2023-12-28 13:42:41.134278,Livros,Centro-Oeste,Pix,2,394.35,5.0
+832,2023-04-08 03:32:34.628857,Eletrônicos,Norte,Pix,3,571.22,4.0
+833,2023-04-10 13:49:53.494578,Casa e Cozinha,Sudeste,Cartão de Crédito,3,205.41,5.0
+834,2023-08-27 00:16:48.840700,Esporte,Norte,Pix,5,570.31,5.0
+835,2023-08-24 13:59:29.974979,Moda,Centro-Oeste,,3,832.44,5.0
+836,2023-10-04 06:19:30.975813,Eletrônicos,Nordeste,Pix,4,897.8,3.0
+837,2023-12-06 09:49:41.484570,Livros,Nordeste,Pix,3,43.72,4.0
+838,2023-04-07 05:41:05.054211,Eletrônicos,Norte,Cartão de Débito,2,223.5,5.0
+839,2023-03-13 08:13:36.680567,Beleza,Sul,Cartão de Crédito,3,289.62,5.0
+840,2023-04-12 02:15:42.785654,Livros,Nordeste,Cartão de Crédito,1,368.23,4.0
+841,2023-04-24 20:16:36.830692,Casa e Cozinha,Norte,Cartão de Débito,2,229.4,
+842,2023-12-19 03:50:35.529608,Esporte,Centro-Oeste,Cartão de Débito,1,195.09,4.0
+843,2023-06-28 04:55:26.772310,Casa e Cozinha,Norte,Cartão de Débito,2,859.78,4.0
+844,2023-06-05 10:28:07.406171,Moda,Nordeste,Pix,4,827.89,5.0
+845,2023-10-06 09:19:39.983319,Eletrônicos,Centro-Oeste,Cartão de Débito,4,56.59,5.0
+846,2023-09-22 17:27:16.363636,Beleza,Norte,Boleto,4,314.85,
+847,2023-03-23 15:57:11.859883,Livros,Sudeste,Pix,1,373.56,5.0
+848,2023-08-30 22:59:56.997497,Livros,,Cartão de Crédito,5,226.53,4.0
+849,2023-08-08 19:06:57.347789,Eletrônicos,Sudeste,Cartão de Crédito,2,571.55,1.0
+850,2023-12-27 15:51:11.559633,Beleza,Sul,Cartão de Crédito,4,581.74,4.0
+851,2023-01-02 05:08:39.432860,Eletrônicos,Centro-Oeste,,2,767.7,4.0
+852,2023-09-16 01:09:39.482902,Moda,Sudeste,Boleto,1,670.67,5.0
+853,2023-01-24 09:01:39.082568,Casa e Cozinha,Nordeste,Cartão de Débito,5,495.18,4.0
+854,2023-06-23 22:55:08.757297,Livros,Nordeste,Cartão de Débito,1,593.42,4.0
+855,2023-02-09 18:28:31.426188,Moda,Sul,Cartão de Crédito,2,257.48,3.0
+856,2023-07-02 03:38:34.929107,Casa e Cozinha,Centro-Oeste,,5,539.85,3.0
+857,2023-11-20 07:39:58.999165,Moda,Centro-Oeste,Pix,5,447.97,4.0
+858,2023-01-27 17:10:27.522935,Beleza,Centro-Oeste,Boleto,1,133.01,5.0
+859,2023-05-02 17:42:53.144286,Livros,Sul,Cartão de Débito,4,229.65,5.0
+860,2023-03-31 13:23:28.173477,Eletrônicos,Centro-Oeste,Pix,2,273.15,5.0
+861,2023-07-06 16:56:02.802335,Eletrônicos,Nordeste,Cartão de Débito,3,833.01,5.0
+862,2023-08-31 13:34:16.713928,Casa e Cozinha,Sudeste,Cartão de Crédito,3,218.89,4.0
+863,2023-05-08 19:26:10.308590,Esporte,Nordeste,Cartão de Débito,1,270.98,5.0
+864,2023-11-14 13:13:51.693077,Beleza,Nordeste,Boleto,2,341.88,3.0
+865,2023-06-24 06:12:18.615512,Casa e Cozinha,Sudeste,Boleto,2,602.41,4.0
+866,2023-02-13 02:37:19.866555,Esporte,Nordeste,Cartão de Crédito,1,119.64,5.0
+867,2023-10-29 03:46:59.349457,Moda,Sul,Boleto,2,859.24,3.0
+868,2023-07-21 13:57:05.854879,Beleza,Sudeste,Boleto,4,781.03,5.0
+869,2023-02-13 17:11:39.582985,Moda,Nordeste,Pix,1,525.84,4.0
+870,2023-11-02 09:47:17.364470,Livros,Norte,Cartão de Débito,4,611.52,5.0
+871,2023-06-02 09:36:28.824020,Beleza,Nordeste,Cartão de Crédito,2,29.74,4.0
+872,2023-09-06 22:34:43.736447,Esporte,Sul,Cartão de Crédito,1,314.97,3.0
+873,2023-02-01 06:27:55.396163,Livros,Centro-Oeste,Cartão de Crédito,2,719.16,5.0
+874,2023-11-19 09:48:29.424520,Eletrônicos,Nordeste,Cartão de Crédito,1,83.57,4.0
+875,2023-03-01 19:21:22.068390,Esporte,Centro-Oeste,Cartão de Crédito,2,264.85,4.0
+876,2023-06-25 11:20:58.048373,Casa e Cozinha,Norte,Boleto,4,532.99,2.0
+877,2023-04-29 09:34:04.703919,Eletrônicos,Nordeste,Pix,4,241.93,5.0
+878,2023-06-17 21:11:51.592994,Eletrônicos,Sudeste,Cartão de Crédito,2,841.57,5.0
+879,2023-11-12 02:56:32.827356,Casa e Cozinha,Centro-Oeste,Pix,1,130.99,4.0
+880,2023-05-25 19:27:22.368640,Beleza,Norte,Pix,3,720.69,
+881,2023-10-07 21:45:29.274395,Eletrônicos,Sudeste,Boleto,4,464.53,5.0
+882,2023-05-08 04:51:50.592160,Esporte,Sudeste,Cartão de Crédito,4,679.04,5.0
+883,2023-02-17 08:37:37.881567,Livros,Sudeste,Boleto,3,289.98,5.0
+884,2023-06-16 16:03:12.160133,Eletrônicos,Sudeste,Cartão de Crédito,2,470.32,4.0
+885,2023-12-07 00:24:01.201000,Esporte,Nordeste,Boleto,1,773.3,5.0
+886,2023-11-06 15:47:35.379482,Moda,Nordeste,Pix,2,428.19,3.0
+887,2023-10-30 08:55:38.782318,Esporte,Nordeste,Cartão de Crédito,5,333.35,3.0
+888,2023-10-16 09:46:05.304420,Livros,,Cartão de Débito,4,489.5,
+889,2023-03-29 10:23:19.165971,Esporte,Norte,Pix,5,649.87,5.0
+890,2023-03-01 04:47:02.351959,Casa e Cozinha,Norte,Cartão de Débito,4,407.55,4.0
+891,2023-07-01 05:47:05.354462,Livros,Sul,Pix,4,845.91,4.0
+892,2023-06-06 15:36:46.839032,Beleza,Norte,Boleto,5,276.03,5.0
+893,2023-09-20 07:09:57.497914,Moda,Nordeste,Cartão de Crédito,5,435.79,2.0
+894,2023-12-13 09:24:28.223519,Casa e Cozinha,Nordeste,Pix,2,684.88,3.0
+895,2023-09-02 09:17:15.863219,Beleza,Sul,Boleto,5,624.87,2.0
+896,2023-12-25 20:08:12.410341,Esporte,Sul,Cartão de Crédito,2,779.32,4.0
+897,2023-09-05 02:51:44.587155,Livros,Norte,Cartão de Crédito,2,897.18,5.0
+898,2023-03-10 21:56:17.814845,Moda,Centro-Oeste,Pix,2,392.77,2.0
+899,2023-03-07 06:30:19.516263,Casa e Cozinha,Sul,Cartão de Crédito,4,113.37,5.0
+900,2023-10-15 11:54:35.729774,Beleza,Sudeste,Pix,4,41.92,4.0
+901,2023-01-05 06:00:18.015012,Beleza,Nordeste,Cartão de Crédito,5,658.29,5.0
+902,2023-12-25 05:33:52.693911,Moda,Sudeste,,4,788.5,
+903,2023-12-25 05:33:52.693911,Esporte,Nordeste,Boleto,5,210.33,5.0
+904,2023-01-14 23:09:33.477898,Moda,Nordeste,Cartão de Débito,4,155.23,5.0
+905,2023-04-09 01:24:04.203502,Beleza,Sul,Pix,1,70.05,
+906,2023-09-13 22:09:30.475396,Eletrônicos,Sul,Cartão de Débito,1,743.09,4.0
+907,2023-02-09 03:54:11.709758,Casa e Cozinha,Sudeste,Pix,5,290.57,5.0
+908,2023-01-29 12:53:26.672226,Moda,,Cartão de Crédito,4,370.5,5.0
+909,2023-07-10 01:04:51.242702,Beleza,Sudeste,Cartão de Crédito,4,459.93,4.0
+910,2023-08-17 21:41:53.094245,Esporte,Centro-Oeste,Pix,2,757.92,4.0
+911,2023-08-29 17:51:17.564637,Beleza,Sudeste,Cartão de Débito,3,590.99,
+912,2023-01-21 15:27:10.358632,Esporte,Norte,Cartão de Crédito,5,559.33,5.0
+913,2023-01-04 00:51:38.582151,Moda,Sudeste,Boleto,3,170.47,4.0
+914,2023-09-22 10:10:06.505421,Esporte,Norte,Cartão de Crédito,3,469.17,4.0
+915,2023-06-16 16:03:12.160133,Livros,Norte,Boleto,5,648.11,5.0
+916,2023-12-18 05:59:05.954962,Livros,Norte,Cartão de Débito,4,876.34,4.0
+917,2023-08-04 20:23:49.190992,Livros,Centro-Oeste,Boleto,5,193.24,5.0
+918,2023-01-07 16:17:36.880733,Eletrônicos,Sudeste,Boleto,3,23.45,5.0
+919,2023-09-05 02:51:44.587155,Moda,Sudeste,Boleto,4,81.64,5.0
+920,2023-04-15 17:41:41.084236,Beleza,Centro-Oeste,Boleto,1,347.63,4.0
+921,2023-04-02 09:06:27.322768,Beleza,Nordeste,Cartão de Crédito,5,741.18,5.0
+922,2023-04-20 21:33:28.673894,Eletrônicos,Sul,Boleto,5,21.32,5.0
+923,2023-04-30 21:59:53.994995,Esporte,Sudeste,Cartão de Crédito,4,419.21,5.0
+924,2023-03-07 21:04:39.232693,Eletrônicos,Sul,Boleto,1,306.37,4.0
+925,2023-02-12 12:03:00.150125,Esporte,Centro-Oeste,Pix,1,61.45,4.0
+926,2023-10-18 12:46:14.311926,Esporte,Nordeste,Cartão de Débito,4,413.46,
+927,2023-10-26 17:29:40.483736,Casa e Cozinha,,Boleto,2,240.45,3.0
+928,2023-10-29 03:46:59.349457,Beleza,Nordeste,Pix,5,326.42,4.0
+929,2023-09-09 01:34:52.743953,Livros,Centro-Oeste,Boleto,5,639.47,4.0
+930,2023-07-27 01:06:03.302752,Esporte,Norte,Boleto,3,476.57,5.0
+931,2023-11-01 11:55:47.789824,Casa e Cozinha,,Boleto,4,125.31,3.0
+932,2023-04-18 18:33:19.666388,Beleza,Sul,Pix,3,865.85,4.0
+933,2023-11-02 17:04:27.222685,Livros,Norte,Cartão de Débito,3,577.78,2.0
+934,2023-12-17 22:41:56.096747,Esporte,Norte,Pix,1,692.79,5.0
+935,2023-09-27 06:44:44.236864,Esporte,Nordeste,Cartão de Débito,5,85.1,4.0
+936,2023-02-08 06:02:42.135112,Eletrônicos,Nordeste,Boleto,3,56.65,4.0
+937,2023-12-09 17:58:29.924937,Eletrônicos,Sul,Cartão de Crédito,1,32.21,4.0
+938,2023-11-03 00:21:37.080900,Beleza,Sudeste,Boleto,4,182.08,5.0
+939,2023-07-03 01:30:04.503753,Livros,Sul,Cartão de Débito,3,381.75,4.0
+940,2023-11-04 12:47:26.371976,Esporte,Sul,Pix,5,843.21,3.0
+941,2023-01-16 04:18:12.910758,Beleza,Centro-Oeste,Boleto,3,419.5,4.0
+942,2023-11-16 08:56:50.842368,Beleza,Centro-Oeste,Pix,4,271.88,
+943,2023-08-25 04:33:49.691409,Moda,Sul,Pix,3,512.31,5.0
+944,2023-09-04 19:34:34.728940,Eletrônicos,Sul,Pix,5,114.06,
+945,2023-05-08 04:51:50.592160,Livros,Sul,Boleto,1,554.41,5.0
+946,2023-10-26 02:55:20.767306,Esporte,Norte,Pix,5,518.06,2.0
+947,2023-09-08 03:43:23.169307,Beleza,Centro-Oeste,Pix,1,715.91,5.0
+948,2023-11-07 20:56:14.812343,Esporte,Sul,Boleto,2,888.22,4.0
+949,2023-06-21 19:54:59.749791,Moda,Nordeste,Pix,5,237.02,5.0
+950,2023-04-23 07:50:47.539616,Livros,Nordeste,,5,466.05,4.0
+951,2023-10-11 20:28:37.431192,Beleza,Norte,Cartão de Débito,4,819.35,4.0
+952,2023-07-20 08:48:26.422018,Esporte,Norte,Cartão de Débito,3,709.89,
+953,2023-10-21 20:55:02.752293,Eletrônicos,Sudeste,Cartão de Débito,1,446.35,4.0
+954,2023-12-19 03:50:35.529608,Moda,Sudeste,Pix,1,851.65,5.0
+955,2023-03-03 00:30:01.501251,Livros,Sudeste,Cartão de Crédito,4,65.65,2.0
+956,2023-04-05 17:15:15.763135,Moda,Norte,Cartão de Crédito,4,838.93,3.0
+957,2023-02-05 05:11:03.552960,Eletrônicos,Norte,Pix,3,59.7,5.0
+958,2023-10-12 03:45:47.289407,Livros,Norte,Cartão de Crédito,3,499.36,5.0
+959,2023-06-24 06:12:18.615512,Moda,Nordeste,Boleto,5,803.04,5.0
+960,2023-03-15 18:30:55.546288,Casa e Cozinha,Norte,Cartão de Crédito,2,247.51,4.0
+961,2023-06-12 17:20:04.003336,Eletrônicos,Nordeste,Pix,3,432.94,4.0
+962,2023-01-23 11:10:09.507923,Eletrônicos,Sudeste,Pix,4,302.03,5.0
+963,2023-04-27 21:08:15.412844,Eletrônicos,Sudeste,Boleto,3,857.65,5.0
+964,2023-05-24 21:35:52.793994,Casa e Cozinha,Sudeste,Cartão de Débito,1,743.93,4.0
+965,2023-05-07 14:17:30.875729,Casa e Cozinha,Sul,Pix,2,642.47,
+966,2023-04-16 00:58:50.942452,Esporte,Sul,Boleto,5,535.05,5.0
+967,2023-07-13 23:47:59.399499,Beleza,Centro-Oeste,Cartão de Crédito,1,741.22,
+968,2023-10-12 18:20:07.005838,Moda,Centro-Oeste,Cartão de Crédito,1,362.16,5.0
+969,2023-10-17 14:54:44.737281,Esporte,Centro-Oeste,Boleto,2,411.08,5.0
+970,2023-09-23 15:18:45.938281,Moda,Sul,Boleto,5,661.05,3.0
+971,2023-08-20 07:59:11.959966,Beleza,Sul,Pix,4,331.61,4.0
+972,2023-07-21 06:39:55.996663,Casa e Cozinha,Centro-Oeste,Cartão de Crédito,5,71.55,5.0
+973,2023-01-08 06:51:56.597164,Beleza,Centro-Oeste,Boleto,3,80.79,4.0
+974,2023-08-04 05:49:29.474562,Casa e Cozinha,Norte,Cartão de Crédito,1,117.1,3.0
+975,2023-12-26 10:42:32.126772,Beleza,Centro-Oeste,Boleto,3,784.67,4.0
+976,2023-02-23 10:20:55.045871,Esporte,Norte,Cartão de Crédito,4,432.92,4.0
+977,2023-03-28 05:14:39.733110,Livros,Nordeste,Cartão de Débito,3,645.9,
+978,2023-01-19 19:44:11.209341,Esporte,Sul,Pix,5,362.72,5.0
+979,2023-11-01 04:38:37.931609,Moda,Centro-Oeste,Cartão de Crédito,3,243.96,4.0
+980,2023-07-20 16:05:36.280233,Esporte,Sul,Cartão de Débito,4,322.27,2.0
+981,2023-07-21 21:14:15.713094,Eletrônicos,Sul,Cartão de Crédito,4,717.85,5.0
+982,2023-02-17 01:20:28.023352,Moda,Sul,Cartão de Crédito,4,568.32,5.0
+983,2023-11-22 10:40:08.006672,Beleza,Nordeste,Cartão de Débito,5,844.81,
+984,2023-10-21 06:20:43.035863,Moda,Sudeste,Cartão de Crédito,4,616.54,5.0
+985,2023-09-15 10:35:19.766472,Livros,Centro-Oeste,Cartão de Crédito,1,519.61,4.0
+986,2023-12-03 01:40:53.044203,Casa e Cozinha,Sudeste,Pix,4,555.02,4.0
+987,2023-07-28 20:49:02.452043,Beleza,,Cartão de Débito,3,849.0,
+988,2023-02-14 15:03:09.157631,Moda,Sudeste,Cartão de Débito,3,712.56,5.0
+989,2023-04-14 12:33:01.651376,Beleza,Sul,Boleto,3,36.28,5.0
+990,2023-05-25 04:53:02.652210,Beleza,Norte,Cartão de Crédito,5,487.71,4.0
+991,2023-11-26 16:40:26.021684,Beleza,Sul,Pix,3,624.18,5.0
+992,2023-06-20 00:12:00.600500,Casa e Cozinha,Sul,Cartão de Crédito,5,677.6,5.0
+993,2023-04-09 23:15:33.778148,Esporte,Sudeste,Cartão de Crédito,5,203.63,4.0
+994,2023-12-20 08:59:14.962468,Beleza,Sul,Boleto,4,782.45,4.0
+995,2023-10-28 05:55:29.774812,Eletrônicos,Sudeste,Cartão de Crédito,1,860.92,4.0
+996,2023-03-06 23:13:09.658048,Livros,Norte,Pix,4,224.49,4.0
+997,2023-05-12 18:09:18.465387,Casa e Cozinha,Centro-Oeste,Pix,4,796.11,1.0
+998,2023-10-16 17:03:15.162635,Moda,Sudeste,Boleto,5,100.83,4.0
+999,2023-08-08 04:32:37.631359,Casa e Cozinha,Norte,Cartão de Crédito,5,64.3,5.0
+1000,2023-01-10 09:52:05.604670,Moda,Centro-Oeste,Pix,3,129.36,1.0
+1001,2023-07-23 02:22:55.145954,Casa e Cozinha,Nordeste,Cartão de Crédito,3,66.1,4.0
+1002,2023-03-28 05:14:39.733110,Moda,Sudeste,Cartão de Crédito,4,762.84,5.0
+1003,2023-05-10 22:26:19.316096,Beleza,Sudeste,Cartão de Crédito,2,67.26,5.0
+1004,2023-03-28 12:31:49.591326,Esporte,Nordeste,Boleto,2,255.42,5.0
+1005,2023-12-21 06:50:44.537114,Moda,Nordeste,Cartão de Crédito,3,106.82,4.0
+1006,2023-11-13 08:05:12.260216,Moda,Sudeste,Pix,2,276.45,5.0
+1007,2023-01-06 03:51:47.589658,Eletrônicos,Nordeste,Cartão de Crédito,3,95.15,3.0
+1008,2023-08-22 03:42:11.109257,Moda,Sul,Pix,5,606.18,5.0
+1009,2023-06-28 19:29:46.488740,Eletrônicos,Centro-Oeste,Cartão de Crédito,4,132.99,3.0
+1010,2023-12-30 16:42:50.141784,Livros,,Pix,1,768.88,5.0
+1011,2023-11-03 07:38:46.939115,Beleza,Centro-Oeste,Pix,4,738.21,4.0
+1012,2023-02-28 14:12:42.635529,Eletrônicos,Sul,Cartão de Crédito,3,27.09,5.0
+1013,2023-06-02 02:19:18.965804,Esporte,Nordeste,Cartão de Crédito,3,807.72,4.0
+1014,2023-10-27 15:21:10.058381,Beleza,Norte,Pix,4,40.62,4.0
+1015,2023-12-11 20:58:38.932443,Eletrônicos,Nordeste,Cartão de Débito,3,227.09,3.0
+1016,2023-02-04 07:19:33.978315,Beleza,Sudeste,Boleto,2,43.66,5.0
+1017,2023-10-15 04:37:25.871559,Beleza,Centro-Oeste,Cartão de Débito,2,312.22,
+1018,2023-09-09 23:26:22.318598,Beleza,Nordeste,Cartão de Débito,3,469.77,5.0
+1019,2023-10-08 12:19:48.990825,Livros,Norte,Cartão de Crédito,3,720.03,2.0
+1020,2023-01-17 09:26:52.343619,Esporte,Sudeste,Boleto,2,314.11,4.0
+1021,2023-08-31 13:34:16.713928,Casa e Cozinha,Sul,Cartão de Débito,3,639.36,
+1022,2023-08-24 21:16:39.833194,Casa e Cozinha,Sul,Cartão de Crédito,3,180.94,4.0
+1023,2023-02-18 21:03:27.172643,Eletrônicos,Norte,Cartão de Débito,4,679.28,5.0
+1024,2023-01-27 02:36:07.806505,Beleza,Sudeste,Cartão de Débito,1,223.86,
+1025,2023-01-17 09:26:52.343619,Eletrônicos,Centro-Oeste,Cartão de Crédito,2,142.04,5.0
+1026,2023-11-09 23:56:23.819849,Livros,Nordeste,Cartão de Crédito,4,179.09,4.0
+1027,2023-09-10 14:00:42.035029,Livros,Sudeste,Cartão de Crédito,1,176.13,4.0
+1028,2023-04-05 17:15:15.763135,Moda,Sul,Boleto,3,468.88,4.0
+1029,2023-08-19 02:50:32.527105,Livros,Norte,Cartão de Débito,3,762.65,5.0
+1030,2023-05-15 04:26:37.331109,Moda,Norte,Cartão de Crédito,4,85.45,4.0
+1031,2023-04-10 06:32:43.636363,Esporte,Nordeste,Pix,3,640.66,4.0
+1032,2023-11-23 23:05:57.297748,Eletrônicos,Norte,Cartão de Débito,5,594.1,4.0
+1033,2023-08-19 17:24:52.243536,Esporte,Norte,Pix,4,787.18,3.0
+1034,2023-06-25 11:20:58.048373,Livros,Sudeste,Boleto,1,231.07,5.0
+1035,2023-11-23 01:14:27.723102,Esporte,Centro-Oeste,Cartão de Crédito,4,413.35,5.0
+1036,2023-11-02 09:47:17.364470,Esporte,Nordeste,Pix,2,834.36,4.0
+1037,2023-01-29 20:10:36.530442,Esporte,Sudeste,Boleto,4,599.09,4.0
+1038,2023-12-04 06:49:32.477064,Livros,Centro-Oeste,Cartão de Crédito,3,359.06,
+1039,2023-12-01 05:57:53.894912,Beleza,Sudeste,Pix,3,131.3,1.0
+1040,2023-12-13 23:58:47.939949,Esporte,Sudeste,Pix,5,247.3,5.0
+1041,2023-09-04 19:34:34.728940,Moda,Norte,Boleto,5,529.38,
+1042,2023-05-29 18:10:30.525437,Livros,Centro-Oeste,Cartão de Crédito,5,650.58,4.0
+1043,2023-05-17 22:01:06.055045,Esporte,Nordeste,Cartão de Crédito,1,125.11,5.0
+1044,2023-02-19 18:54:56.747289,Beleza,Nordeste,Pix,5,545.64,
+1045,2023-02-24 22:46:44.336947,Livros,Centro-Oeste,Pix,1,502.06,4.0
+1046,2023-05-23 01:52:53.644703,Casa e Cozinha,Norte,Pix,5,469.85,4.0
+1047,2023-10-03 23:02:21.117598,Beleza,Sul,Cartão de Crédito,1,625.76,4.0
+1048,2023-08-11 19:58:35.929941,Moda,Sudeste,Boleto,4,756.14,4.0
+1049,2023-09-07 13:09:03.452877,Esporte,Norte,Boleto,4,300.85,5.0
+1050,2023-10-14 06:45:56.296914,Casa e Cozinha,Centro-Oeste,Cartão de Crédito,3,801.78,5.0
+1051,2023-01-02 19:42:59.149291,Casa e Cozinha,Sudeste,Cartão de Débito,1,157.16,5.0
+1052,2023-04-10 21:07:03.352793,Livros,Nordeste,Boleto,2,168.13,3.0
+1053,2023-08-23 23:25:10.258548,Casa e Cozinha,Sul,Pix,3,251.09,3.0
+1054,2023-02-15 12:54:38.732276,Moda,Nordeste,Cartão de Débito,4,120.78,5.0
+1055,2023-12-03 08:58:02.902418,Moda,Centro-Oeste,Cartão de Débito,1,218.83,2.0
+1056,2023-02-14 07:45:59.299416,Eletrônicos,Sudeste,Boleto,5,109.17,5.0
+1057,2023-10-05 11:28:10.408673,Moda,Centro-Oeste,Cartão de Débito,2,742.25,4.0
+1058,2023-08-01 04:57:50.892410,Beleza,Sudeste,Cartão de Débito,4,137.99,5.0
+1059,2023-01-25 14:10:18.515429,Casa e Cozinha,Norte,Boleto,3,676.36,5.0
+1060,2023-06-05 17:45:17.264386,Moda,Sul,Boleto,1,57.4,4.0
+1061,2023-09-05 02:51:44.587155,Livros,Norte,Cartão de Débito,2,854.44,4.0
+1062,2023-08-03 22:32:19.616346,Eletrônicos,Norte,Pix,1,644.38,4.0
+1063,2023-08-15 04:07:24.370308,Casa e Cozinha,Centro-Oeste,Cartão de Crédito,5,21.01,4.0
+1064,2023-11-07 06:21:55.095913,Eletrônicos,Sul,Cartão de Débito,3,691.01,5.0
+1065,2023-08-03 07:57:59.899916,Casa e Cozinha,Sudeste,Cartão de Débito,1,469.96,5.0
+1066,2023-05-23 16:27:13.361134,Livros,Sudeste,Pix,4,704.74,5.0
+1067,2023-12-13 16:41:38.081734,Eletrônicos,Nordeste,,3,477.41,
+1068,2023-04-30 21:59:53.994995,Esporte,Sudeste,Cartão de Débito,4,582.31,4.0
+1069,2023-03-20 22:22:43.135946,Beleza,Centro-Oeste,Cartão de Crédito,1,710.9,2.0
+1070,2023-09-02 02:00:06.005004,Beleza,Norte,Cartão de Crédito,3,373.52,4.0
+1071,2023-10-11 05:54:17.714762,Casa e Cozinha,Norte,Cartão de Crédito,4,17.4,5.0
+1072,2023-10-02 10:36:31.826522,Esporte,Norte,Boleto,5,767.2,4.0
+1073,2023-11-23 15:48:47.439532,Eletrônicos,Sul,Boleto,5,352.09,5.0
+1074,2023-10-13 01:37:16.864053,Esporte,Sudeste,Cartão de Crédito,1,454.0,4.0
+1075,2023-09-16 23:01:09.057547,Esporte,Centro-Oeste,Cartão de Crédito,3,21.87,
+1076,2023-06-29 17:21:16.063386,Eletrônicos,Sul,Boleto,2,450.5,
+1077,2023-08-05 10:58:08.907422,Livros,,Pix,3,888.04,2.0
+1078,2023-12-25 12:51:02.552126,Esporte,Centro-Oeste,Cartão de Débito,5,261.27,4.0
+1079,2023-07-11 13:30:40.533778,Esporte,Centro-Oeste,Cartão de Débito,4,364.95,5.0
+1080,2023-01-18 14:35:31.776480,Livros,Centro-Oeste,Cartão de Crédito,2,623.16,4.0
+1081,2023-02-08 13:19:51.993327,Esporte,Norte,Pix,1,736.09,4.0
+1082,2023-08-12 03:15:45.788156,Esporte,Centro-Oeste,Boleto,2,384.39,5.0
+1083,2023-08-07 13:58:17.914929,Esporte,Sudeste,Cartão de Crédito,1,289.06,4.0
+1084,2023-12-12 11:32:58.648874,Beleza,Centro-Oeste,Pix,2,844.98,5.0
+1085,2023-06-09 09:11:15.562969,Moda,Norte,Pix,1,614.27,5.0
+1086,2023-06-07 20:45:26.271893,Livros,Centro-Oeste,Pix,1,120.33,3.0
+1087,2023-06-17 06:37:31.876563,Esporte,Nordeste,Boleto,2,76.0,4.0
+1088,2023-03-13 15:30:46.538782,Beleza,Nordeste,Boleto,2,442.94,4.0
+1089,2023-05-30 16:02:00.100083,Livros,Norte,Cartão de Débito,1,209.78,5.0
+1090,2023-01-01 21:51:29.574645,Casa e Cozinha,Sudeste,,5,239.78,3.0
+1091,2023-07-21 21:14:15.713094,Casa e Cozinha,Sudeste,Pix,2,791.76,5.0
+1092,2023-05-14 21:09:27.472894,Esporte,Sul,Pix,3,94.27,4.0
+1093,2023-01-09 12:00:36.030025,Beleza,Norte,Boleto,4,648.1,3.0
+1094,2023-12-10 15:49:59.499582,Beleza,Centro-Oeste,Cartão de Débito,1,254.96,4.0
+1095,2023-07-04 21:13:03.653044,Livros,Norte,Pix,1,687.89,4.0
+1096,2023-09-02 02:00:06.005004,Livros,Sul,Cartão de Débito,4,654.33,4.0
+1097,2023-01-23 11:10:09.507923,Beleza,Norte,Cartão de Débito,5,21.54,5.0
+1098,2023-09-12 02:26:31.326105,Livros,,Pix,4,465.58,4.0
+1099,2023-12-21 21:25:04.253544,Beleza,Sul,Boleto,2,138.3,3.0
+1100,2023-02-08 13:19:51.993327,Moda,Sudeste,Pix,4,781.61,2.0
+1101,2023-01-13 10:43:44.186822,Beleza,Centro-Oeste,Pix,1,786.35,5.0
+1102,2023-01-13 03:26:34.328607,Casa e Cozinha,Sul,Cartão de Débito,4,385.24,5.0
+1103,2023-10-11 05:54:17.714762,Livros,Nordeste,Pix,3,408.29,4.0
+1104,2023-01-11 00:26:25.321100,Beleza,Sudeste,Boleto,2,283.41,5.0
+1105,2023-11-12 17:30:52.543786,Beleza,Nordeste,Pix,4,649.2,4.0
+1106,2023-12-24 00:25:13.261050,Livros,Sudeste,Boleto,1,332.42,5.0
+1107,2023-10-30 16:12:48.640533,Moda,Centro-Oeste,Boleto,2,252.0,4.0
+1108,2023-06-28 04:55:26.772310,Moda,Centro-Oeste,Cartão de Débito,1,397.52,2.0
+1109,2023-04-14 12:33:01.651376,Livros,Norte,Cartão de Crédito,5,95.97,
+1110,2023-01-08 21:26:16.313594,Eletrônicos,Nordeste,Cartão de Crédito,3,675.74,4.0
+1111,2023-07-15 19:30:58.548790,Livros,,Cartão de Débito,5,26.15,5.0
+1112,2023-08-10 14:49:56.497080,Livros,Centro-Oeste,Pix,3,585.37,4.0
+1113,2023-02-20 16:46:26.321934,Moda,Sul,Cartão de Débito,4,176.84,5.0
+1114,2023-07-04 21:13:03.653044,Moda,Centro-Oeste,Boleto,2,220.68,5.0
+1115,2023-03-23 01:22:52.143452,Livros,Sul,Cartão de Crédito,4,577.53,2.0
+1116,2023-09-06 22:34:43.736447,Livros,Sudeste,Cartão de Débito,3,893.75,5.0
+1117,2023-05-18 19:52:35.629691,Livros,Centro-Oeste,Pix,3,703.28,5.0
+1118,2023-10-02 17:53:41.684737,Moda,Centro-Oeste,Cartão de Débito,3,214.87,5.0
+1119,2023-10-07 14:28:19.416180,Livros,Sudeste,Cartão de Crédito,1,170.78,4.0
+1120,2023-10-25 12:21:01.050875,Livros,Centro-Oeste,,2,781.62,5.0
+1121,2023-08-01 19:32:10.608840,Esporte,Sul,Cartão de Débito,4,408.1,2.0
+1122,2023-07-12 04:05:00.250208,Eletrônicos,Centro-Oeste,Cartão de Crédito,4,136.29,4.0
+1123,2023-02-09 03:54:11.709758,Casa e Cozinha,Nordeste,Boleto,5,778.06,5.0
+1124,2023-11-06 08:30:25.521267,Eletrônicos,Norte,Boleto,3,737.24,5.0
+1125,2023-09-06 08:00:24.020016,Esporte,Sul,Cartão de Crédito,3,885.76,1.0
+1126,2023-07-30 01:57:41.884904,Casa e Cozinha,Nordeste,Cartão de Débito,3,820.12,4.0
+1127,2023-08-29 17:51:17.564637,Livros,Sudeste,Cartão de Crédito,4,768.83,4.0
+1128,2023-01-09 12:00:36.030025,Esporte,Sul,Boleto,5,61.53,4.0
+1129,2023-02-14 22:20:19.015846,Livros,Norte,Pix,1,107.41,4.0
+1130,2023-01-04 00:51:38.582151,Moda,Norte,Cartão de Débito,2,518.55,5.0
+1131,2023-07-24 22:05:54.295246,Beleza,Sudeste,Boleto,1,485.36,4.0
+1132,2023-12-11 20:58:38.932443,Esporte,Sudeste,Cartão de Débito,4,420.3,5.0
+1133,2023-02-26 11:12:33.628023,Moda,Sul,Cartão de Crédito,3,366.16,5.0
+1134,2023-09-02 16:34:25.721434,Esporte,Centro-Oeste,Pix,2,396.62,4.0
+1135,2023-08-14 13:33:04.653878,Esporte,Sudeste,Cartão de Crédito,4,518.83,4.0
+1136,2023-01-30 10:44:56.246872,Moda,Centro-Oeste,Pix,4,16.84,4.0
+1137,2023-01-17 09:26:52.343619,Casa e Cozinha,Nordeste,Cartão de Débito,4,245.73,4.0
+1138,2023-07-08 19:56:11.809841,Eletrônicos,Norte,Cartão de Débito,2,473.68,5.0
+1139,2023-07-21 06:39:55.996663,Livros,Centro-Oeste,Cartão de Crédito,2,654.16,4.0
+1140,2023-08-18 19:33:22.668890,Esporte,Norte,Pix,5,169.13,5.0
+1141,2023-05-03 22:51:32.577147,Livros,Centro-Oeste,Pix,5,498.99,4.0
+1142,2023-01-21 15:27:10.358632,Beleza,Nordeste,Cartão de Débito,1,647.3,4.0
+1143,2023-08-16 16:33:13.661384,Moda,Sudeste,Cartão de Crédito,2,408.5,1.0
+1144,2023-12-22 11:59:23.969974,Livros,Nordeste,Pix,2,38.97,1.0
+1145,2023-10-18 12:46:14.311926,Moda,Sudeste,Cartão de Débito,2,412.6,4.0
+1146,2023-04-21 12:07:48.390325,Livros,Sudeste,Boleto,5,277.35,4.0
+1147,2023-05-27 00:36:01.801501,Eletrônicos,Norte,Cartão de Crédito,4,837.74,5.0
+1148,2023-03-02 17:12:51.643035,Eletrônicos,Nordeste,Boleto,3,125.28,5.0
+1149,2023-02-16 10:46:08.306922,Eletrônicos,Centro-Oeste,Cartão de Crédito,5,592.44,4.0
+1150,2023-01-22 20:35:49.791492,Eletrônicos,Nordeste,Cartão de Débito,2,61.66,4.0
+1151,2023-08-05 03:40:59.049207,Eletrônicos,Norte,Pix,5,409.86,4.0
+1152,2023-03-31 13:23:28.173477,Eletrônicos,Sudeste,Pix,1,505.27,4.0
+1153,2023-11-12 17:30:52.543786,Moda,Norte,Pix,2,278.69,4.0
+1154,2023-01-19 05:09:51.492910,Esporte,Sul,Cartão de Crédito,1,417.74,4.0
+1155,2023-10-12 18:20:07.005838,Livros,Sul,Cartão de Débito,2,159.75,4.0
+1156,2023-01-13 10:43:44.186822,Eletrônicos,Centro-Oeste,Boleto,5,284.15,3.0
+1157,2023-01-08 06:51:56.597164,Moda,Norte,Cartão de Débito,4,564.68,1.0
+1158,2023-11-19 09:48:29.424520,Moda,Centro-Oeste,Boleto,3,282.09,3.0
+1159,2023-02-09 11:11:21.567973,Moda,Centro-Oeste,Cartão de Crédito,1,811.27,5.0
+1160,2023-02-02 11:36:34.829024,Esporte,Sul,Cartão de Crédito,5,571.14,4.0
+1161,2023-02-21 21:55:05.754795,Livros,Centro-Oeste,Boleto,4,403.2,4.0
+1162,2023-01-31 15:53:35.679733,Esporte,Sul,Boleto,5,49.3,5.0
+1163,2023-09-20 14:27:07.356130,Casa e Cozinha,Sudeste,Boleto,1,457.1,5.0
+1164,2023-06-08 18:36:55.846538,Moda,,Cartão de Débito,3,691.83,5.0
+1165,2023-03-25 04:23:01.150959,Casa e Cozinha,Centro-Oeste,Boleto,5,250.02,5.0
+1166,2023-11-20 22:14:18.715596,Beleza,Sul,Cartão de Crédito,2,728.99,2.0
+1167,2023-09-05 17:26:04.303586,Eletrônicos,Nordeste,Cartão de Crédito,4,237.85,5.0
+1168,2023-10-18 05:29:04.453711,Eletrônicos,Centro-Oeste,Pix,5,744.02,5.0
+1169,2023-11-12 17:30:52.543786,Esporte,,Boleto,4,90.46,1.0
+1170,2023-04-10 21:07:03.352793,Livros,Sudeste,Cartão de Débito,2,781.57,4.0
+1171,2023-01-04 08:08:48.440366,Casa e Cozinha,Nordeste,Cartão de Débito,3,456.78,5.0
+1172,2023-03-07 06:30:19.516263,Livros,Sul,Cartão de Débito,3,277.44,4.0
+1173,2023-04-13 14:41:32.076730,Esporte,Centro-Oeste,Pix,2,249.63,1.0
+1174,2023-07-20 08:48:26.422018,Eletrônicos,Sul,Cartão de Crédito,4,397.33,1.0
+1175,2023-12-02 03:49:23.469557,Livros,Sudeste,Cartão de Débito,5,899.16,4.0
+1176,2023-04-24 05:42:17.114261,Livros,,Cartão de Crédito,2,209.99,3.0
+1177,2023-10-23 23:55:11.759799,Eletrônicos,Sudeste,Pix,1,106.35,5.0
+1178,2023-08-04 05:49:29.474562,Casa e Cozinha,Sul,Boleto,4,532.76,5.0
+1179,2023-05-22 04:01:24.070058,Eletrônicos,Nordeste,Boleto,3,447.36,3.0
+1180,2023-12-04 14:06:42.335279,Livros,Norte,Boleto,2,478.91,5.0
+1181,2023-05-29 03:36:10.809007,Casa e Cozinha,Nordeste,Cartão de Débito,3,605.24,4.0
+1182,2023-01-14 23:09:33.477898,Casa e Cozinha,Nordeste,Boleto,4,251.42,3.0
+1183,2023-08-24 21:16:39.833194,Eletrônicos,Norte,Cartão de Débito,3,820.94,5.0
+1184,2023-11-12 10:13:42.685571,Livros,Norte,Pix,2,400.57,5.0
+1185,2023-08-04 13:06:39.332777,Esporte,Centro-Oeste,Pix,4,129.24,5.0
+1186,2023-05-02 10:25:43.286071,Livros,Centro-Oeste,Cartão de Débito,1,671.93,5.0
+1187,2023-10-25 12:21:01.050875,Moda,Nordeste,,2,584.15,5.0
+1188,2023-12-03 16:15:12.760633,Beleza,Nordeste,Boleto,5,294.43,5.0
+1189,2023-03-17 14:13:54.695579,Esporte,Sudeste,Boleto,2,565.04,4.0
+1190,2023-04-29 09:34:04.703919,Casa e Cozinha,Sudeste,Boleto,4,209.58,5.0
+1191,2023-04-12 09:32:52.643869,Esporte,Centro-Oeste,Cartão de Débito,2,408.68,
+1192,2023-07-10 15:39:10.959132,Casa e Cozinha,Centro-Oeste,Pix,1,810.98,5.0
+1193,2023-02-11 06:54:20.717264,Casa e Cozinha,Sudeste,Boleto,1,133.18,3.0
+1194,2023-09-25 18:18:54.945788,Esporte,Sudeste,Pix,5,357.23,4.0
+1195,2023-07-28 13:31:52.593828,Casa e Cozinha,Sul,Boleto,3,741.71,5.0
+1196,2023-09-08 18:17:42.885738,Casa e Cozinha,Sul,Boleto,4,873.0,3.0
+1197,2023-08-09 09:41:17.064220,Moda,Sudeste,Cartão de Débito,4,416.72,
+1198,2023-06-30 00:38:25.921601,Livros,Sul,Cartão de Crédito,3,463.69,3.0
+1199,2023-10-28 05:55:29.774812,Livros,Norte,Cartão de Débito,1,521.37,3.0
+1200,2023-04-23 15:07:57.397831,Beleza,Centro-Oeste,Boleto,1,840.13,
+637,2023-03-17 14:13:54.695579,Beleza,Centro-Oeste,Boleto,3,455.07,5.0
+684,2023-02-07 22:45:32.276897,Esporte,Sudeste,Pix,3,177.65,4.0
+1034,2023-06-25 11:20:58.048373,Livros,Sudeste,Boleto,1,231.07,5.0
+191,2023-02-14 07:45:59.299416,Livros,Sudeste,Cartão de Crédito,4,288.29,4.0
+1084,2023-12-12 11:32:58.648874,Beleza,Centro-Oeste,Pix,2,844.98,5.0
+284,2023-12-12 18:50:08.507089,Livros,Norte,Cartão de Débito,5,708.15,5.0
+818,2023-01-28 00:27:37.381150,Esporte,Nordeste,Cartão de Crédito,3,282.1,5.0
+315,2023-04-08 03:32:34.628857,Beleza,Centro-Oeste,Boleto,5,138.23,2.0
+538,2023-09-07 20:26:13.311092,Esporte,Norte,Pix,1,497.76,5.0
+665,2023-03-17 06:56:44.837364,Esporte,Sul,Boleto,5,249.6,5.0
+240,2023-05-01 12:34:13.711426,Livros,Centro-Oeste,Boleto,2,367.48,4.0
+136,2023-12-26 03:25:22.268557,Esporte,Centro-Oeste,Cartão de Crédito,3,188.24,5.0
+336,2023-11-01 04:38:37.931609,Livros,Sudeste,Boleto,2,163.2,3.0
+190,2023-05-03 01:00:03.002502,Eletrônicos,Norte,Cartão de Crédito,5,779.18,5.0
+839,2023-03-13 08:13:36.680567,Beleza,Sul,Cartão de Crédito,3,289.62,5.0
+322,2023-12-05 11:58:11.909924,Moda,Sudeste,Pix,1,221.27,5.0
+1147,2023-05-27 00:36:01.801501,Eletrônicos,Norte,Cartão de Crédito,4,837.74,5.0
+229,2023-06-04 12:36:37.831526,Casa e Cozinha,Nordeste,Pix,3,63.2,3.0
+481,2023-10-15 11:54:35.729774,Beleza,Centro-Oeste,Pix,3,856.47,4.0
+1044,2023-02-19 18:54:56.747289,Beleza,Nordeste,Pix,5,545.64,
+1007,2023-01-06 03:51:47.589658,Eletrônicos,Nordeste,Cartão de Crédito,3,95.15,3.0
+307,2023-10-07 07:11:09.557964,Casa e Cozinha,Nordeste,Pix,2,840.25,3.0
+1093,2023-01-09 12:00:36.030025,Beleza,Norte,Boleto,4,648.1,3.0
+569,2023-01-28 00:27:37.381150,Esporte,Centro-Oeste,Cartão de Crédito,4,206.67,5.0
+221,2023-02-15 20:11:48.590492,Beleza,Sudeste,Cartão de Débito,1,726.32,5.0
+832,2023-04-08 03:32:34.628857,Eletrônicos,Norte,Pix,3,571.22,4.0
+582,2023-08-16 23:50:23.519599,Eletrônicos,Nordeste,Boleto,3,291.29,4.0
+199,2023-07-14 07:05:09.257714,Beleza,Sul,Cartão de Crédito,2,799.03,4.0
+917,2023-08-04 20:23:49.190992,Livros,Centro-Oeste,Boleto,5,193.24,5.0
+456,2023-03-26 09:31:40.583819,Esporte,Nordeste,Cartão de Débito,1,117.27,4.0
