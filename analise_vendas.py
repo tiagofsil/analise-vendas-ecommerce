@@ -615,8 +615,6 @@ def exibir_conclusoes(faturamento_por_categoria, vendas_por_regiao):
     print(f"- A categoria de produto mais lucrativa foi: {categoria_mais_lucrativa}")
     print(f"- A região com maior número de vendas foi: {regiao_com_mais_vendas}")
     print("- Os gráficos gerados estão disponíveis na pasta 'graficos/'.")
-    print("- Este projeto demonstra o uso de leitura de dados, limpeza,")
-    print("  criação de colunas, agrupamentos, filtros e visualizações.")
 
 
 # -----------------------------------------------------------------------
