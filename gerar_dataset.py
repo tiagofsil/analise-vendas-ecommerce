@@ -1,12 +1,7 @@
 """
-Script auxiliar - usado apenas para GERAR o arquivo vendas_ecommerce.csv
-que será utilizado pelo projeto principal (analise_vendas.py).
+Gera o arquivo vendas_ecommerce.csv, uma base fictícia de vendas usada em analise_vendas.py.
 
-Este script NÃO faz parte do portfólio. Ele simula um banco de dados
-de vendas de um e-commerce, incluindo de forma proposital:
-- valores nulos
-- linhas duplicadas
-- inconsistências (para que o projeto principal possa tratá-las)
+Inclui valores nulos e linhas duplicadas de propósito, para praticar a limpeza dos dados.
 """
 
 import numpy as np
